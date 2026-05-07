@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "IES")(type "KiCad")(uri "${KIPRJMOD}/IES.pretty")(options "")(descr ""))
+)

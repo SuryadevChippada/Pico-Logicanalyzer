@@ -1,0 +1,1115 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.0,
+          "height": 0.875,
+          "width": 0.2
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "min_clearance": 0.25
+        }
+      },
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "ignore",
+        "connection_width": "ignore",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "ignore",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "warning",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "ignore",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "ignore",
+        "zones_intersect": "ignore"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.2,
+        "min_connection": 0.125,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.3,
+        "min_microvia_diameter": 0.0,
+        "min_microvia_drill": 0.0,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.25,
+        "min_track_width": 0.125,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.45,
+        "solder_mask_to_copper_clearance": 0.005,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [
+        0.0,
+        0.125,
+        0.15,
+        0.16039,
+        0.175,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 2.0,
+          "min_amplitude": 0.1,
+          "single_sided": false,
+          "spacing": 0.32
+        }
+      },
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.55,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.4
+        },
+        {
+          "diameter": 0.75,
+          "drill": 0.45
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.45
+        }
+      ],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "lib_symbol_issues|4584700|1219200|6f6f94f3-f489-4140-bec2-b5531f93f57d|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|5321300|1219200|2e14b7a3-a1c9-489b-8e38-e366640e3b08|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|825500|1066800|10e24082-8103-45e0-a63a-d0368f6411a5|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|825500|1625600|ae331c6d-4c91-49a3-962c-b6899365213c|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_mismatch|3048000|1371600|93f28b17-029b-4db4-be85-8dd51d4febc5|00000000-0000-0000-0000-000000000000|||",
+        "i changed it"
+      ],
+      [
+        "lib_symbol_mismatch|4445000|647700|236c273d-2786-4302-82a7-d12ac674b32a|00000000-0000-0000-0000-000000000000|||",
+        "i changed it"
+      ],
+      [
+        "lib_symbol_mismatch|825500|508000|daf9ef9f-2531-4d4b-8bb3-27f5ff6b084a|00000000-0000-0000-0000-000000000000|||",
+        "i changed it"
+      ],
+      [
+        "multiple_net_names|4241800|647700|4ebc9c9a-5e67-4c6e-ac90-e5fdc9b6a0c9|3f2b714d-9f21-47c5-9fe9-8f9071163600|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        ""
+      ],
+      [
+        "multiple_net_names|5168900|1371600|95507098-80b7-4651-ac7c-a5bde781542b|f14bebac-7ef6-4ac1-8563-e48101dea9a3|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        ""
+      ],
+      [
+        "multiple_net_names|5168900|1371600|efe802bc-1ed6-4fd9-bca3-4c1b19511629|692e8b1e-da64-4689-85b1-5fdf01a546cc|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        ""
+      ],
+      [
+        "pin_to_pin|2235200|1549400|4567c8a9-13af-48c4-a209-221d7b57f9fb|4aa6a213-47b2-47fa-9943-fa25559e60d0|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2362200|1549400|cf254ccb-3fa7-42ce-87f2-0b4baa6f8da3|a69df861-a3de-4226-97b4-421603df58cd|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2362200|787400|dc5e76d8-defe-4439-86f1-4a56122446be|ec135873-89ce-4606-b1fe-f3d339c1afc7|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2387600|1231900|b9712917-b0b1-4733-80a9-446c8c5ed591|ca2e27e3-f50a-4362-9881-ade6b900dda1|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2489200|787400|0603bab1-ea9b-45fd-8f0c-3d7d37fe1eec|edbfb00b-b506-4afa-bd80-91cc0ac496ed|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2514600|1231900|4c69b636-9852-452d-b42b-672ac030d40f|f560c66b-9c5d-4ed0-bade-eed253769b45|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2679700|2552700|595e4e7e-f1f5-4db9-bf89-e1e0f837772a|50d43e26-8453-49a0-b1a9-c8c320a6d361|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|2679700|2895600|cde5f71d-6398-4156-9d22-fb26facba760|7a946414-2971-433e-bc2e-67257511911a|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|3543300|889000|70942ac3-f6fd-4796-9f82-339ae48827bf|7d43ca1d-e274-4ac2-a7ad-bc61fb447ed4|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|3543300|990600|0e3d9b11-8cb2-4965-9a12-b54780b8d0d6|2333fbb3-f501-42c8-972c-1ca6e6c7bc0c|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|3670300|889000|3211680d-1d99-4031-884a-1d43373c1f2b|622e5c28-34b9-4002-9ce0-3f9be64dda28|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|3670300|990600|581ce555-5a1a-44fb-9a8c-16c75a5b9f92|68e2bccb-1e5b-4c25-9340-1c909285e330|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|3949700|1308100|7fd5c2de-aae9-4c67-892e-7912ac06c320|ce00429c-72a2-441e-91f2-485dc130ebe4|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|3949700|1384300|52ac8b69-36da-440e-b61d-3c340bed0369|4ece064d-90f5-495d-aa11-1efb72d13429|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4445000|673100|663bccf6-7f86-44a0-a61c-575f196ef60f|bcffa208-6389-4c74-9aa3-9187fa533382|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4445000|698500|5a33f9e7-4534-4519-8405-8750836df468|1f49fd9b-28c8-49f7-821b-8dfb4630c911|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4635500|444500|85e733ec-c85a-495e-9aff-1cd7db8d3eff|33b553e3-38ba-411b-a5b5-0d0da9307bb1|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4762500|444500|a54a6277-ba33-48f4-9a47-c4ea38f9cf9e|3bc3f901-c66c-4adc-adb6-9994764c36ea|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4953000|2082800|db79af96-45fc-470c-b761-dceecd6e19e2|765354d4-4ca3-40ed-a9e6-ce2f44c58749|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|4978400|1765300|6c63c65f-a009-4ef3-adea-94c4ef289d79|ec559a75-c1a0-497f-9016-87cd99f8f9f2|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5029200|2082800|6afb31c5-49da-4fa6-877d-3982c716688e|5478fa4f-d6ce-4c48-a437-7b2bca6161f2|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5054600|1765300|b11650b9-85f6-41b9-9e74-6395111bf58e|25618cbc-0657-4115-9a88-2e5377ce995c|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5257800|1803400|0948c348-3c85-46b8-a957-81363b6c59e4|a74ceae2-7b6c-41e1-b4a5-48c622141e37|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5257800|2057400|5478fa4f-d6ce-4c48-a437-7b2bca6161f2|41776981-4895-4702-b970-fd607a5bc6bd|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5283200|1803400|25618cbc-0657-4115-9a88-2e5377ce995c|7db998b2-4e56-425f-a917-307d33de2f5e|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5283200|2057400|71909872-589f-495b-89b6-7c07e74c9e03|ce0ef9e1-97e0-49b5-8ca0-764d72e8f161|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5359400|673100|c90d17a1-6697-421c-a7fa-2a34a5d9b2ba|c4b0e8a0-714c-4689-b502-22bc4563f84d|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5359400|698500|377cf101-7a7f-40cb-a243-4aa799ae122c|926dbd3e-935d-495d-bdba-9da23a3e1c45|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5359400|723900|9364f94c-e207-4706-8ba4-e10a1ac6b5af|c71ede18-74bd-45ec-9a82-0d1eefea3a5c|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5486400|1168400|07b295ed-e547-448f-8277-1ca7dc3194df|e9f7179b-4557-4ac8-908d-3029d6930cf2|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|5486400|1244600|0bfc7bfa-591f-4a87-9b03-c3c21d016b0e|c0b4f95c-ab5d-4712-8f56-03a40afc1656|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must changed the type of pins"
+      ],
+      [
+        "pin_to_pin|825500|2692400|298371c3-2867-4371-8830-3b2438374fbb|e8389eed-cbdc-48a5-8db5-cdc21c15a80e|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|825500|2743200|781e0f97-9845-488c-b2b4-221ce61fdd40|e92652d8-d22e-41dd-ac57-f2f43d83175d|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|825500|2971800|c1c00a1e-02b8-4de5-be89-aba8ec5d5c51|e8389eed-cbdc-48a5-8db5-cdc21c15a80e|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ],
+      [
+        "pin_to_pin|825500|3022600|da86dd40-f31a-4ea4-b4ac-01a3d0483a2b|66433c41-929d-4d59-860b-017a740a390c|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44|/afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+        "must change the type of pins"
+      ]
+    ],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
+      "hier_label_mismatch": "error",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "RP2350A_LogicAnalyzer.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "A_min",
+          "name": "A_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_nom",
+          "name": "A_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CREATOR",
+          "name": "CREATOR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_max",
+          "name": "D_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_min",
+          "name": "D_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "D_nom",
+          "name": "D_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description_1",
+          "name": "Description_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_max",
+          "name": "E_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_min",
+          "name": "E_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "E_nom",
+          "name": "E_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_max",
+          "name": "L1_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_min",
+          "name": "L1_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L1_nom",
+          "name": "L1_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_max",
+          "name": "L_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_min",
+          "name": "L_min",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L_nom",
+          "name": "L_nom",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VERIFIER",
+          "name": "VERIFIER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "A_max",
+          "name": "A_max",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "Logic Analyzer RP2350A",
+    "plot_directory": "",
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "RP2350A_LogicAnalyzer.kicad_sch",
+        "name": "RP2350A_LogicAnalyzer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
+      "Root"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}
