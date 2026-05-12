@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP W25Q16JVSSIQ_TR
+D FLASH - NOR Memory IC 16Mbit SPI - Quad I/O 133 MHz 8-SOIC
+K
+F https://www.winbond.com/resource-files/w25q16jv%20spi%20revg%2003222018%20plus.pdf
+$ENDCMP
+#
+#End Doc Library

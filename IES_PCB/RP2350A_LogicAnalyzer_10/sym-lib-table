@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "IES_PCB_pico_analyzer")(type "KiCad")(uri "/mnt/46B2645D16CCAAF4/IES_StHK/Pico_Analyzer/pico-logicanalyzer/IES_PCB/devices/IES_PCB_pico_analyzer.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,9 @@
+Manufacturer=Winbond
+PartNumber=W25Q16JVSSIQ TR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=1.1
+Released=2023-04-10 04:55:13
+Downloaded=2026-05-12 15:09:30
+3D=Y
