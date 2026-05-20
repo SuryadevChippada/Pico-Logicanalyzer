@@ -1,0 +1,9 @@
+Manufacturer=Microchip
+PartNumber=MCP47FVB11A3-E/ST
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=1.1
+Released=2021-11-16 07:16:46
+Downloaded=2026-05-20 12:25:30
+3D=Y

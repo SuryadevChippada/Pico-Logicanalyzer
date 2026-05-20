@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCP47FVB11A3-E_ST
+D Digital to Analog Converters - DAC Single channel 10bit volatile, I2C DAC
+K
+F https://datasheet.datasheetarchive.com/originals/dk/DKDS-15/280422.pdf
+$ENDCMP
+#
+#End Doc Library

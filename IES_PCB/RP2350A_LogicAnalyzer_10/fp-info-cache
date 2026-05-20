@@ -1,4 +1,4 @@
-27641155636488967
+27644714171039992
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -63497,6 +63497,13 @@ GCT_USB4105-GF-A
 16
 16
 IES_PCB_Footprints
+QFN40P180X260X55-16N
+16-Lead Ultrathin Molded Leadless Package (UMLP)
+Integrated Circuit
+0
+16
+16
+IES_PCB_Footprints
 SC70-6_DCK_TEX
 
 TXU0101DCKR 
@@ -63520,6 +63527,13 @@ TXU0101DCKR
 IES_PCB_Footprints
 SOIC127P790X216-8N
 8-Pin SOIC 208-mil (Package Code SS)
+Integrated Circuit
+0
+8
+8
+IES_PCB_Footprints
+SOP65P640X120-8N
+8-lead
 Integrated Circuit
 0
 8

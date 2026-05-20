@@ -1123,6 +1123,10 @@
     [
       "afb538c3-bfc1-4978-b6c0-19cd07ca5c44",
       "Root"
+    ],
+    [
+      "0b3fd798-06c6-4a55-9af1-90fcec68547b",
+      "I2C_breakout"
     ]
   ],
   "text_variables": {},

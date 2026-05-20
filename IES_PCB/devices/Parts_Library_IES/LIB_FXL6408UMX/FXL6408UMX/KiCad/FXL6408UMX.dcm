@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FXL6408UMX
+D Interrupt Pin to Alert Processor of Status Changes; 8 Independently Configurable I/O Ports; 4X Expansion of Connected Processor I/O Ports; Selectable Device Address; Voltage Translation Capable from 1.65 V I2C Port Up to 4.0 V GPIO Pins; 6 mA Output Drive; Low-Power Quiescent Current: 1.5 A; Fully Integrated I2C Slave
+K
+F https://www.onsemi.com/pub/Collateral/FXL6408-D.PDF
+$ENDCMP
+#
+#End Doc Library
