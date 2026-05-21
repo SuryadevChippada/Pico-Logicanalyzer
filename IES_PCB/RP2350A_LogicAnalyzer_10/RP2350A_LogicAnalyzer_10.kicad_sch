@@ -9,447 +9,6 @@
 		(date "29/11/2025")
 	)
 	(lib_symbols
-		(symbol "2026-03-04_21-48-51:SS13D16VG4PA"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW"
-				(at 20.32 7.62 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "SS13D16VG4PA"
-				(at 20.32 5.08 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "SW4_SS13D16VG4PA_CNK"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "SS13D16VG4PA"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SS13D16VG4PA"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SW4_SS13D16VG4PA_CNK"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SS13D16VG4PA_0_1"
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -12.7)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 17.78 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 16.51 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 17.78 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -12.7) (xy 33.02 -12.7)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.1925 -4.7625) (xy 16.51 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.1925 -5.3975) (xy 17.145 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 -5.08) (xy 16.1925 -5.3975)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.145 -5.08) (xy 16.1925 -4.7625)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.4625 -0.9525) (xy 17.78 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 0) (xy 17.78 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -1.27) (xy 18.0975 -0.9525)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -1.905) (xy 17.4625 -0.9525)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.255) (xy 17.4625 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.89) (xy 17.4625 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.89) (xy 18.0975 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -10.16) (xy 17.78 -8.89)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 18.0975 -0.9525) (xy 17.78 -1.905)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 18.0975 -9.2075) (xy 17.78 -8.255)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -5.08) (xy 17.4625 -1.5875)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -5.08) (xy 33.02 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 22.86 -5.08)
-					(radius 0.3048)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 -12.7) (xy 33.02 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 7.62)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 40.64 -5.08 180)
-					(length 7.62)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ABM8-272-T3:ABM8-272-T3"
 			(pin_names
 				(offset 0.254)
@@ -5769,6 +5328,265 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LED:WS2812B"
 			(pin_names
 				(offset 0.254)
@@ -8677,449 +8495,6 @@
 						(effects
 							(font
 								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SS13D16VG4PA_1"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW1"
-				(at 20.32 7.62 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "SS13D16VG4PA"
-				(at 20.32 5.08 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "Library:SW4_SS13D16VG4PA_CNK"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "SS13D16VG4PA"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SS13D16VG4PA"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SW4_SS13D16VG4PA_CNK"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SS13D16VG4PA_1_0_1"
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -12.7)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 17.78 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 16.51 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 17.78 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -12.7) (xy 33.02 -12.7)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.1925 -4.7625) (xy 16.51 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.1925 -5.3975) (xy 17.145 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 -5.08) (xy 16.1925 -5.3975)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.145 -5.08) (xy 16.1925 -4.7625)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.4625 -0.9525) (xy 17.78 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 0) (xy 17.78 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -1.27) (xy 18.0975 -0.9525)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -1.905) (xy 17.4625 -0.9525)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.255) (xy 17.4625 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.89) (xy 17.4625 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.89) (xy 18.0975 -9.2075)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -10.16) (xy 17.78 -8.89)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 18.0975 -0.9525) (xy 17.78 -1.905)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 18.0975 -9.2075) (xy 17.78 -8.255)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -5.08) (xy 17.4625 -1.5875)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -5.08) (xy 33.02 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 22.86 -5.08)
-					(radius 0.3048)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 -12.7) (xy 33.02 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 40.64 -5.08 180)
-					(length 7.62)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SS13D16VG4PA_1_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14062,6 +13437,18 @@
 		)
 		(uuid "2070c0bb-3c38-4351-8d65-44d41ba64b01")
 	)
+	(text "ext. VREF\nFallback\n"
+		(exclude_from_sim no)
+		(at 40.64 366.522 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "26cca16a-0d5e-4d02-bd9b-ed587395d7f9")
+	)
 	(text "USB C "
 		(exclude_from_sim no)
 		(at 469.9 97.79 0)
@@ -14086,7 +13473,7 @@
 		)
 		(uuid "510fd7d1-c812-4b84-8227-0ee0c41e7d0d")
 	)
-	(text "Connector & Switch"
+	(text "Connector"
 		(exclude_from_sim no)
 		(at 49.53 220.98 0)
 		(effects
@@ -14779,6 +14166,10 @@
 		(uuid "5553ded4-826b-480e-98bf-35f7f2630776")
 	)
 	(no_connect
+		(at 414.02 195.58)
+		(uuid "6bdfb120-6979-4c24-8988-4c1f82a43e63")
+	)
+	(no_connect
 		(at 127 300.99)
 		(uuid "93bee338-a499-4108-a0bf-637e303bc25b")
 	)
@@ -14793,6 +14184,10 @@
 	(no_connect
 		(at 411.48 273.05)
 		(uuid "d2457827-3441-457e-ad70-0848c0fdba0a")
+	)
+	(no_connect
+		(at 414.02 198.12)
+		(uuid "f8a6f6cb-eed4-407f-9993-f9de9a884b67")
 	)
 	(wire
 		(pts
@@ -15406,6 +14801,16 @@
 	)
 	(wire
 		(pts
+			(xy 426.72 205.74) (xy 414.02 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e8966ac-7412-4a16-808f-352f7cced574")
+	)
+	(wire
+		(pts
 			(xy 233.68 289.56) (xy 237.49 289.56)
 		)
 		(stroke
@@ -15413,16 +14818,6 @@
 			(type default)
 		)
 		(uuid "1efbafa9-3fbf-470e-962e-6db0bce04a39")
-	)
-	(wire
-		(pts
-			(xy 50.8 384.81) (xy 64.77 384.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f250318-0bf6-4f6a-ae78-b896d8bb5123")
 	)
 	(wire
 		(pts
@@ -15516,7 +14911,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 379.73) (xy 113.03 379.73)
+			(xy 130.81 369.57) (xy 138.43 369.57)
 		)
 		(stroke
 			(width 0)
@@ -15723,6 +15118,16 @@
 			(type default)
 		)
 		(uuid "2bf1d340-5b65-46af-9cba-9a4ef2038f47")
+	)
+	(wire
+		(pts
+			(xy 426.72 203.2) (xy 414.02 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c5fc068-2dc5-4133-a345-7988c8d58720")
 	)
 	(wire
 		(pts
@@ -15946,7 +15351,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 374.65) (xy 64.77 374.65)
+			(xy 127 384.81) (xy 127 374.65)
 		)
 		(stroke
 			(width 0)
@@ -16316,6 +15721,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 351.79) (xy 87.63 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f0012d2-c6c2-4a21-92ff-4f307eaad086")
+	)
+	(wire
+		(pts
 			(xy 265.43 111.76) (xy 285.75 111.76)
 		)
 		(stroke
@@ -16493,16 +15908,6 @@
 			(type default)
 		)
 		(uuid "590c3898-ec58-47e2-a9b9-3fae15ba1457")
-	)
-	(wire
-		(pts
-			(xy 49.53 334.01) (xy 63.5 334.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59258bd2-e0b0-4055-bc4d-0333e563878f")
 	)
 	(wire
 		(pts
@@ -16926,7 +16331,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 323.85) (xy 63.5 323.85)
+			(xy 87.63 383.54) (xy 87.63 374.65)
 		)
 		(stroke
 			(width 0)
@@ -17266,6 +16671,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 351.79) (xy 127 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "840ae94c-c7c0-43ba-ab99-1d240d5c00c1")
+	)
+	(wire
+		(pts
 			(xy 259.08 106.68) (xy 285.75 106.68)
 		)
 		(stroke
@@ -17396,13 +16811,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 355.6) (xy 64.77 355.6)
+			(xy 426.72 208.28) (xy 414.02 208.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ce37f3b-fee0-4152-9c4b-11e9e42ab163")
+		(uuid "8d187c2e-d6af-4769-8730-86d38f8f112d")
 	)
 	(wire
 		(pts
@@ -17853,6 +17268,16 @@
 			(type default)
 		)
 		(uuid "a36a8873-1362-40fd-827a-95c37974347e")
+	)
+	(wire
+		(pts
+			(xy 107.95 351.79) (xy 107.95 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e6ce01-d351-4aae-a7ee-b15948c2795e")
 	)
 	(wire
 		(pts
@@ -18396,7 +17821,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 350.52) (xy 64.77 350.52)
+			(xy 107.95 384.81) (xy 107.95 374.65)
 		)
 		(stroke
 			(width 0)
@@ -18606,7 +18031,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 355.6) (xy 113.03 355.6)
+			(xy 111.76 369.57) (xy 119.38 369.57)
 		)
 		(stroke
 			(width 0)
@@ -18874,6 +18299,16 @@
 		)
 		(uuid "dc2a956c-6fff-4621-8f83-8ace83661af2")
 	)
+	(polyline
+		(pts
+			(xy 17.78 344.805) (xy 193.04 344.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcb5bd93-5f5a-463d-b027-d27ac6ea4ee7")
+	)
 	(wire
 		(pts
 			(xy 480.06 121.92) (xy 487.68 121.92)
@@ -19026,16 +18461,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 328.93) (xy 63.5 328.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5bb404d-bc89-4d75-a9b4-18bbe87d32cf")
-	)
-	(wire
-		(pts
 			(xy 78.74 270.51) (xy 88.9 270.51)
 		)
 		(stroke
@@ -19076,7 +18501,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 328.93) (xy 113.03 328.93)
+			(xy 91.44 369.57) (xy 100.33 369.57)
 		)
 		(stroke
 			(width 0)
@@ -19253,16 +18678,6 @@
 			(type default)
 		)
 		(uuid "f0589fa6-30f7-47ed-ad56-edceaa6c1731")
-	)
-	(wire
-		(pts
-			(xy 49.53 360.68) (xy 64.77 360.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f09339a6-c404-46d8-9e6a-85320c38cd29")
 	)
 	(wire
 		(pts
@@ -19536,16 +18951,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 379.73) (xy 64.77 379.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fef0567f-bb33-4594-a8b1-b5fb7a35747d")
-	)
-	(wire
-		(pts
 			(xy 146.05 129.54) (xy 161.29 129.54)
 		)
 		(stroke
@@ -19574,8 +18979,8 @@
 		)
 		(uuid "ffa99819-019d-456e-9fed-af8461e43c87")
 	)
-	(label "VREF_1"
-		(at 113.03 355.6 180)
+	(label "VREF_2"
+		(at 119.38 369.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19673,6 +19078,16 @@
 			(justify right bottom)
 		)
 		(uuid "1b8e1402-c04a-4041-804a-bc059fbdd573")
+	)
+	(label "LDO_REF2"
+		(at 107.95 351.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c4de22b-d9cc-44df-bbb0-97384198e050")
 	)
 	(label "CHAN_10_OUT"
 		(at 68.58 73.66 0)
@@ -19794,6 +19209,16 @@
 		)
 		(uuid "4358a859-907a-4aaa-8dbb-d5d5bfe28e65")
 	)
+	(label "LDO_REF3"
+		(at 127 351.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44186f49-f50a-422c-9497-0548a7b693cc")
+	)
 	(label "CHAN_18_OUT"
 		(at 68.58 129.54 0)
 		(effects
@@ -19895,7 +19320,7 @@
 		(uuid "503c55f8-1c40-4d42-81ba-3fe78725025f")
 	)
 	(label "EXT_VREF"
-		(at 54.61 323.85 0)
+		(at 87.63 383.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19913,6 +19338,16 @@
 			(justify left bottom)
 		)
 		(uuid "5373215c-6a06-4498-9e16-b321fb8f62bb")
+	)
+	(label "LDO_REF3"
+		(at 426.72 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5459530b-e081-4bb7-94b7-b1c7f89d8350")
 	)
 	(label "CHAN_26_IN"
 		(at 361.95 175.26 180)
@@ -20004,8 +19439,18 @@
 		)
 		(uuid "6924b3c4-929b-4f51-bf46-bd94133f8f98")
 	)
-	(label "VREF_0"
-		(at 113.03 328.93 180)
+	(label "LDO_REF1"
+		(at 87.63 351.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b52c6bc-e6a7-4c96-9054-5574ad8a4b16")
+	)
+	(label "VREF_1"
+		(at 100.33 369.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20205,7 +19650,7 @@
 		(uuid "84f5843f-34f0-4dee-ac62-2f8cec61f6d0")
 	)
 	(label "EXT_VREF"
-		(at 54.61 374.65 0)
+		(at 127 384.81 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20265,7 +19710,7 @@
 		(uuid "8a28fc21-8594-4c62-8597-334727f5d8a6")
 	)
 	(label "EXT_VREF"
-		(at 54.61 350.52 0)
+		(at 107.95 384.81 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20413,6 +19858,16 @@
 			(justify left bottom)
 		)
 		(uuid "b3e20371-f7b0-4915-ac64-29ced5216261")
+	)
+	(label "LDO_REF2"
+		(at 426.72 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b50203eb-d597-478d-b0c3-ffb53d2009b1")
 	)
 	(label "EXT_TRIG"
 		(at 78.74 267.97 0)
@@ -20594,8 +20049,8 @@
 		)
 		(uuid "d7fe7735-e73f-484e-962e-3237ce63dd07")
 	)
-	(label "VREF_2"
-		(at 113.03 379.73 180)
+	(label "VREF_3"
+		(at 138.43 369.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20633,6 +20088,16 @@
 			(justify right bottom)
 		)
 		(uuid "dd99e6f5-0d35-457e-8569-f991d9387596")
+	)
+	(label "LDO_REF1"
+		(at 426.72 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e555d74c-8e2f-4199-a194-648bd05714bf")
 	)
 	(label "CHAN_4_IN"
 		(at 360.68 119.38 180)
@@ -21171,147 +20636,6 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
 					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "2026-03-04_21-48-51:SS13D16VG4PA")
-		(at 64.77 374.65 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0d5e07a9-fc74-47a8-907c-314fdd5629c4")
-		(property "Reference" "SW3"
-			(at 85.09 367.03 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SS13D16VG4PA"
-			(at 85.09 369.57 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Library:SW4_SS13D16VG4PA_CNK"
-			(at 64.77 374.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "SS13D16VG4PA"
-			(at 64.77 374.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 374.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b9dc9ca0-67d2-4792-a6d0-1269b2237fd4")
-		)
-		(pin "4"
-			(uuid "c802be6c-0b0e-4825-8799-41118e822056")
-		)
-		(pin "3"
-			(uuid "b25f26f4-dee3-4635-8e9a-0f51476ad617")
-		)
-		(pin "2"
-			(uuid "d675a5e2-1937-4ad4-a797-0bb3621c1d0b")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 50.8 384.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "107c13d8-287f-47f6-893e-fdbf90129de7")
-		(property "Reference" "#PWR094"
-			(at 50.8 388.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 49.53 381 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 384.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 384.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 50.8 384.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3b7257d4-f5a5-435e-82d3-5724edc4111f")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -22900,7 +22224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VREF_1"
+		(property "Value" "VREF_2"
 			(at 70.612 89.916 0)
 			(effects
 				(font
@@ -25276,83 +24600,6 @@
 		)
 	)
 	(symbol
-		(lib_name "SS13D16VG4PA_1")
-		(lib_id "2026-03-04_21-48-51:SS13D16VG4PA")
-		(at 63.5 323.85 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b8cdd03-1847-431d-a820-9080a8d52bb0")
-		(property "Reference" "SW1"
-			(at 83.82 316.23 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SS13D16VG4PA"
-			(at 83.82 318.77 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Library:SW4_SS13D16VG4PA_CNK"
-			(at 63.5 323.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "SS13D16VG4PA"
-			(at 63.5 323.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 323.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c445373e-fc9f-454f-aa43-7810d4e686a4")
-		)
-		(pin "3"
-			(uuid "5635483b-f677-44bf-bb9f-bf30ac219474")
-		)
-		(pin "2"
-			(uuid "ab07bbe4-0f99-4403-8df2-a74753c6014b")
-		)
-		(pin "4"
-			(uuid "638774cf-f790-4ea3-8097-7fe701c63276")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 406.4 255.27 90)
 		(unit 1)
@@ -25503,7 +24750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VREF_2"
+		(property "Value" "VREF_3"
 			(at 70.612 145.796 0)
 			(effects
 				(font
@@ -26314,71 +25561,6 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
 					(reference "#FLG08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 52.07 328.93 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c1eae75-99c8-44c8-aaef-9ae04ee9892a")
-		(property "Reference" "#PWR089"
-			(at 52.07 332.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 54.61 326.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 52.07 328.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "655217ff-51ab-4dbf-8871-f35108770a2b")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -30873,6 +30055,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 127 369.57 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c41164a-f5ae-455a-a581-9d5a600e3dbc")
+		(property "Reference" "JP3"
+			(at 124.206 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 123.19 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+			(at 127 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 127 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ad4acc5d-ba55-4238-8b12-15c9f19698a4")
+		)
+		(pin "3"
+			(uuid "fdd8cbcc-8214-4ad7-8591-5e6bf1b66b0a")
+		)
+		(pin "2"
+			(uuid "b7a71c76-1436-4a8a-833f-264b839816b7")
+		)
+		(instances
+			(project "RP2350A_LogicAnalyzer_10"
+				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 63.5 90.17 90)
 		(unit 1)
@@ -31285,16 +30539,25 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 49.53 360.68 0)
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 87.63 369.57 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "8412e4d7-65ab-410f-ad92-8f9ffe9aefa8")
-		(property "Reference" "#PWR092"
-			(at 49.53 364.49 0)
+		(uuid "83277af4-25c7-4470-9726-32513c45b85b")
+		(property "Reference" "JP1"
+			(at 84.836 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 83.82 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31302,16 +30565,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 48.26 356.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 360.68 0)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+			(at 87.63 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31319,8 +30574,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 49.53 360.68 0)
+		(property "Datasheet" "~"
+			(at 87.63 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31328,8 +30583,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 49.53 360.68 0)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 87.63 369.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31338,88 +30593,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c2c2dc9-e07d-4721-a5f0-7ad5e6ad9513")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "2026-03-04_21-48-51:SS13D16VG4PA")
-		(at 64.77 350.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84bade41-9da5-4b7e-b996-0a5ae7492ad9")
-		(property "Reference" "SW2"
-			(at 85.09 342.9 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SS13D16VG4PA"
-			(at 85.09 345.44 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Library:SW4_SS13D16VG4PA_CNK"
-			(at 64.77 350.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "SS13D16VG4PA"
-			(at 64.77 350.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 350.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "80ff6a0a-62b1-4e18-8a52-cd5838f817c1")
+			(uuid "82535d37-63d7-4524-aab0-32ca7b058d96")
 		)
 		(pin "3"
-			(uuid "764867a2-dc03-48d2-b7b8-c6365cde5f71")
+			(uuid "5650fb32-0a07-4959-a75c-907bca9909a4")
 		)
-		(pin "1"
-			(uuid "73e77587-3209-448d-964d-f5d7dd8a7f2c")
-		)
-		(pin "4"
-			(uuid "8983d57a-7ccb-49bc-a400-37f0075b2514")
+		(pin "2"
+			(uuid "fa6c04ed-91df-4510-97e0-65962c0e9f91")
 		)
 		(instances
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "SW2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -35980,71 +35165,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+1V8")
-		(at 54.61 379.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "afb668bb-d973-4425-9e85-5b2fc6809650")
-		(property "Reference" "#PWR093"
-			(at 54.61 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 57.912 378.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 379.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 379.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 54.61 379.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5f71d34d-6154-43ca-8c39-b2b34c997b3a")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR093")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ERJ-2RKF33R0X:ERJ-2RKF33R0X")
 		(at 248.92 81.28 0)
 		(unit 1)
@@ -37216,7 +36336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VREF_0"
+		(property "Value" "VREF_1"
 			(at 70.612 31.496 0)
 			(effects
 				(font
@@ -38232,6 +37352,78 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
 					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 107.95 369.57 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c85acbe4-c6fa-4298-9358-ee7a22327d35")
+		(property "Reference" "JP2"
+			(at 105.156 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 104.14 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+			(at 107.95 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 107.95 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 107.95 369.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d23ba55-8e71-4900-bdea-57b755ed8b47")
+		)
+		(pin "3"
+			(uuid "304378db-9cf6-4c84-ba5a-f7b8b69c6b19")
+		)
+		(pin "2"
+			(uuid "0a6ab8db-5d5a-4d15-9a4d-da4cfa1ed3e2")
+		)
+		(instances
+			(project "RP2350A_LogicAnalyzer_10"
+				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -39474,71 +38666,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 49.53 334.01 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "df9adb3a-3edd-41dd-8011-77dd35b1c786")
-		(property "Reference" "#PWR090"
-			(at 49.53 337.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 52.07 332.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 334.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 334.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 49.53 334.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2c165a68-e494-4a4c-a3e9-72da86a2ccbf")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "EXB-2HV270JV:EXB-2HV270JV")
 		(at 59.69 119.38 0)
 		(unit 1)
@@ -40553,71 +39680,6 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
 					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 53.34 355.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ebd8c019-b10b-4b94-a415-13dbf338b36e")
-		(property "Reference" "#PWR091"
-			(at 53.34 359.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 56.642 354.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 355.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 355.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 53.34 355.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e4885fd8-7ed7-4587-ac11-6de331eec016")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44"
-					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -42369,7 +41431,7 @@
 				(justify right)
 			)
 		)
-		(pin "EXT_GPIO02" bidirectional
+		(pin "EXT_GPIO06" bidirectional
 			(at 414.02 193.04 0)
 			(uuid "2f3d2ab9-66f0-4855-bd3d-5fdd7a0681d1")
 			(effects
