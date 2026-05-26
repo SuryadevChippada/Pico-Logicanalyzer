@@ -5648,6 +5648,16 @@
 		)
 		(uuid "31137c58-20ab-49a2-b32d-2e1ca0d2036d")
 	)
+	(label "LAT1"
+		(at 92.71 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d1a6fec-9710-4b2f-b938-074a4a18b3f8")
+	)
 	(label "LAT2"
 		(at 92.71 45.72 0)
 		(effects
@@ -5707,16 +5717,6 @@
 			(justify left bottom)
 		)
 		(uuid "ae1331ea-ce05-4653-96f9-74ed01a9e21a")
-	)
-	(label "LAT1"
-		(at 92.71 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f35ee838-4d85-4586-8f1d-4f731f8dbd0c")
 	)
 	(label "DAC_OUT2"
 		(at 52.07 142.24 180)
@@ -5781,6 +5781,17 @@
 			(justify left)
 		)
 		(uuid "39b2241b-4f99-4184-9258-78195be40467")
+	)
+	(hierarchical_label "EXT_GPIO05"
+		(shape bidirectional)
+		(at 92.71 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "448213b2-64d5-4e55-97dd-a5c84d59ed08")
 	)
 	(hierarchical_label "I2C1_SDA"
 		(shape input)
@@ -5880,17 +5891,6 @@
 			(justify right)
 		)
 		(uuid "d2acd5ad-cc1e-425d-b4d6-4589dbbbb35d")
-	)
-	(hierarchical_label "EXT_GPIO06"
-		(shape bidirectional)
-		(at 92.71 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d901d834-3f04-4dcc-94fe-12a841e5b275")
 	)
 	(hierarchical_label "VDDIO"
 		(shape input)
