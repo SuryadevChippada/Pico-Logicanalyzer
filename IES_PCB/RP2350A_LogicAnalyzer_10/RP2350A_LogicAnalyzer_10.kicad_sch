@@ -13244,6 +13244,17 @@
 		)
 		(uuid "510fd7d1-c812-4b84-8227-0ee0c41e7d0d")
 	)
+	(text "Wenn ich das richtig verstehe, dann hat CHAIN zwei Pins:\n-Trigger out\n- Trigger in -> COMPLEX_TRIGGER zugeordnet -> löst JMP aus"
+		(exclude_from_sim no)
+		(at 53.086 308.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8fa0d6e7-d454-44b8-9636-b6f26f20ce5e")
+	)
 	(text "Connector"
 		(exclude_from_sim no)
 		(at 49.53 220.98 0)
