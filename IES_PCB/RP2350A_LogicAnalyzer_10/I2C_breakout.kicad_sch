@@ -1506,6 +1506,265 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3VP"
 			(power)
 			(pin_numbers
@@ -1732,16 +1991,131 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "level-shifter verhindert vbus=5V "
-		(exclude_from_sim no)
-		(at 128.524 24.892 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(symbol "power:VBUS"
+			(power)
+			(pin_numbers
+				(hide yes)
 			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(uuid "01a5aa54-55b1-4148-9aaa-4ef4fd006e09")
 	)
 	(text "I2C adress:\n0x43"
 		(exclude_from_sim no)
@@ -1753,15 +2127,17 @@
 		)
 		(uuid "01b3c05d-1c49-422b-9741-067008c5514a")
 	)
-	(text "V_REF auf VDD?"
+	(text "INPUT Reference selection"
 		(exclude_from_sim no)
-		(at 40.894 102.87 0)
+		(at 253.746 87.122 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.5 2.5)
+				(thickness 0.508)
+				(bold yes)
 			)
 		)
-		(uuid "3ab46c2c-f39b-4429-9296-f5174454f9f2")
+		(uuid "3e6388ab-3563-4b11-ba49-ac5dd1253501")
 	)
 	(text "I2C adress:\n0x63"
 		(exclude_from_sim no)
@@ -1806,16 +2182,6 @@
 		)
 		(uuid "7ea1c5f0-d6de-439e-8788-0125f520ce3d")
 	)
-	(text "Immer an, kein Low-power diasble?"
-		(exclude_from_sim no)
-		(at 130.048 21.844 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8becef3b-6103-423f-829b-adcb2560abc1")
-	)
 	(text "I2C adress:\n0x62"
 		(exclude_from_sim no)
 		(at 75.946 150.876 0)
@@ -1859,6 +2225,16 @@
 			)
 		)
 		(uuid "ef1a0278-6a54-47f2-b3da-de1759e44473")
+	)
+	(text "Leave voltage level as is, only change \n- if level shifters are changed for 5V compliance\n- DAC biasing resistors are changed for 5V range\n(for future revisions)"
+		(exclude_from_sim no)
+		(at 253.238 122.682 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f13079c4-fd0a-40a5-ac61-34e3e428c285")
 	)
 	(junction
 		(at 147.32 156.21)
@@ -1969,12 +2345,6 @@
 		(uuid "47b40220-9de2-4d7a-83cc-5a84b8286100")
 	)
 	(junction
-		(at 53.34 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48f7f212-7785-4d6d-aa34-35cfdb677631")
-	)
-	(junction
 		(at 175.26 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2065,12 +2435,6 @@
 		(uuid "82f2bcfe-bbfe-47d6-ad46-49a8560c525d")
 	)
 	(junction
-		(at 53.34 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8667d37e-82cf-44cf-965d-48f6d65f24be")
-	)
-	(junction
 		(at 177.8 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2105,12 +2469,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1a69d55-5ae3-4fd1-8b60-521653f8fd99")
-	)
-	(junction
-		(at 53.34 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce5f8b91-951f-4705-87c5-32b088111f45")
 	)
 	(junction
 		(at 176.53 106.68)
@@ -2324,16 +2682,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 168.91) (xy 53.34 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11a7d124-00a1-4050-ba29-0eda0a60388f")
-	)
-	(wire
-		(pts
 			(xy 160.02 124.46) (xy 168.91 124.46)
 		)
 		(stroke
@@ -2474,6 +2822,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 97.79) (xy 53.34 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2514803c-a526-4cc0-ac0d-2b594940cf64")
+	)
+	(wire
+		(pts
 			(xy 129.54 83.82) (xy 142.24 83.82)
 		)
 		(stroke
@@ -2481,6 +2839,16 @@
 			(type default)
 		)
 		(uuid "26148730-1e3a-4f18-b6b3-4abd77998c79")
+	)
+	(wire
+		(pts
+			(xy 53.34 160.02) (xy 53.34 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2877e82b-387f-4ce1-9630-8a626804c215")
 	)
 	(wire
 		(pts
@@ -2554,6 +2922,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 72.39) (xy 129.54 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34df48c5-184f-4a2e-aa28-849be227dd83")
+	)
+	(wire
+		(pts
 			(xy 130.81 133.35) (xy 119.38 133.35)
 		)
 		(stroke
@@ -2571,16 +2949,6 @@
 			(type default)
 		)
 		(uuid "383abef8-add0-4a81-afe0-0b3e09eed3bc")
-	)
-	(wire
-		(pts
-			(xy 53.34 171.45) (xy 53.34 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39659859-4c4c-4f9b-9fed-fa25a2c93bd1")
 	)
 	(wire
 		(pts
@@ -2721,6 +3089,16 @@
 			(type default)
 		)
 		(uuid "48dadcb9-4d1d-4924-9a2d-d67ee7ac8dc2")
+	)
+	(wire
+		(pts
+			(xy 242.57 102.87) (xy 238.76 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4926b33d-09ff-4239-b7be-d8e55a84ce5e")
 	)
 	(wire
 		(pts
@@ -2894,16 +3272,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 34.29) (xy 128.27 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f6215c3-42e6-4805-8ed3-2fa109916be5")
-	)
-	(wire
-		(pts
 			(xy 128.27 36.83) (xy 128.27 40.64)
 		)
 		(stroke
@@ -2944,7 +3312,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 168.91) (xy 58.42 168.91)
+			(xy 30.48 168.91) (xy 58.42 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3074,6 +3442,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 128.27) (xy 53.34 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75072e27-b64f-41f3-b723-8b183c7aff46")
+	)
+	(wire
+		(pts
 			(xy 34.29 45.72) (xy 34.29 50.8)
 		)
 		(stroke
@@ -3081,16 +3459,6 @@
 			(type default)
 		)
 		(uuid "79f4d8eb-c7fd-4886-bdf9-b3fc8c44d15b")
-	)
-	(wire
-		(pts
-			(xy 53.34 139.7) (xy 53.34 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ae27271-255e-4677-9a1b-2003673e119e")
 	)
 	(wire
 		(pts
@@ -3134,16 +3502,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 130.81) (xy 130.81 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82e71a36-e803-4926-b1bb-0aa4810b193e")
-	)
-	(wire
-		(pts
 			(xy 48.26 142.24) (xy 48.26 144.78)
 		)
 		(stroke
@@ -3154,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 137.16) (xy 53.34 137.16)
+			(xy 30.48 137.16) (xy 58.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3364,16 +3722,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 137.16) (xy 58.42 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cb5aa79-ea75-421b-b1d2-2bc90f020be0")
-	)
-	(wire
-		(pts
 			(xy 34.29 50.8) (xy 62.23 50.8)
 		)
 		(stroke
@@ -3421,6 +3769,16 @@
 			(type default)
 		)
 		(uuid "a204ce7e-a19f-47dd-b10d-bc61c3923f3e")
+	)
+	(polyline
+		(pts
+			(xy 224.155 134.62) (xy 283.845 134.62)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "a24cc04f-1c2c-44f4-80be-75cd8f906aea")
 	)
 	(wire
 		(pts
@@ -3494,13 +3852,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 106.68) (xy 53.34 106.68)
+			(xy 30.48 106.68) (xy 58.42 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ac4cc49f-e55f-49fe-97a9-ecfe6f49118e")
+	)
+	(wire
+		(pts
+			(xy 128.27 25.4) (xy 128.27 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1bb3a9-928a-4c62-89a5-5e66d6bec9a9")
 	)
 	(wire
 		(pts
@@ -3511,26 +3879,6 @@
 			(type default)
 		)
 		(uuid "adea6d0b-cf9c-478a-855b-5d5d4f6ba9f1")
-	)
-	(wire
-		(pts
-			(xy 53.34 109.22) (xy 53.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae7553aa-8e68-4e4b-8b47-e77455b44af2")
-	)
-	(wire
-		(pts
-			(xy 53.34 106.68) (xy 58.42 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aea03a44-ae40-4774-9a4c-993854270b2a")
 	)
 	(wire
 		(pts
@@ -3571,6 +3919,16 @@
 			(type default)
 		)
 		(uuid "b457e85d-6a12-4b08-95ae-639022633980")
+	)
+	(wire
+		(pts
+			(xy 130.81 121.92) (xy 130.81 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b50e2f71-d03b-49e7-967c-e3b07416cb1b")
 	)
 	(wire
 		(pts
@@ -3891,16 +4249,6 @@
 			(type default)
 		)
 		(uuid "e6093302-2842-4c88-9ac8-e6f6b20c72e6")
-	)
-	(wire
-		(pts
-			(xy 129.54 81.28) (xy 129.54 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6c8a94a-7a19-449f-86f4-deab489df552")
 	)
 	(wire
 		(pts
@@ -5638,6 +5986,16 @@
 		)
 		(uuid "16a17811-409e-4422-935c-ae2ddc570d88")
 	)
+	(label "V_REF_IN"
+		(at 53.34 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "289d0f15-8d91-49ca-a906-ccc302622e86")
+	)
 	(label "LAT1"
 		(at 93.98 111.76 0)
 		(effects
@@ -5667,6 +6025,26 @@
 			(justify left bottom)
 		)
 		(uuid "43e723ff-790e-4a15-be5b-e06b8bbdaadb")
+	)
+	(label "V_REF_IN"
+		(at 130.81 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5241ec54-8937-46f9-920a-5144a792afa2")
+	)
+	(label "V_REF_IN"
+		(at 53.34 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "782c9004-2523-4a71-b265-dfdd0ad43c26")
 	)
 	(label "DAC_OUT2"
 		(at 190.5 93.98 0)
@@ -5717,6 +6095,46 @@
 			(justify left bottom)
 		)
 		(uuid "ae1331ea-ce05-4653-96f9-74ed01a9e21a")
+	)
+	(label "V_REF_IN"
+		(at 128.27 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5432bd0-6a4a-49e7-86a2-c3fa695ec03c")
+	)
+	(label "V_REF_IN"
+		(at 53.34 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4f007e1-6c83-4531-a38b-5cff79d230a1")
+	)
+	(label "V_REF_IN"
+		(at 129.54 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e71cf08b-c6aa-46f2-bc07-019b4850c260")
+	)
+	(label "V_REF_IN"
+		(at 242.57 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "efe1b8eb-ab3a-4086-9cda-2382228056fd")
 	)
 	(label "DAC_OUT2"
 		(at 52.07 142.24 180)
@@ -5935,6 +6353,72 @@
 			(justify left)
 		)
 		(uuid "fb0dffd5-edc0-491d-8350-9001249a3f69")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 234.95 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "044d966d-de49-406b-90d2-21ad8b2a720d")
+		(property "Reference" "#PWR073"
+			(at 234.95 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 234.95 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 234.95 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4165fc7c-798e-4369-8c97-460a64642247")
+		)
+		(instances
+			(project "RP2350A_LogicAnalyzer_10"
+				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "IES_PCB_pico_analyzer:MCP47FVB11A3-E_ST")
@@ -6958,7 +7442,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "71.9679k"
+		(property "Value" "71.967k"
 			(at 177.8 54.6099 0)
 			(effects
 				(font
@@ -7074,136 +7558,6 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3VP")
-		(at 129.54 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "44524e96-aeca-4094-9231-d272584fbb1a")
-		(property "Reference" "#PWR090"
-			(at 133.35 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 133.858 79.756 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VP\""
-			(at 129.54 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bb89de4a-98ce-4310-97f7-4cc8e6ef88cb")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3VP")
-		(at 130.81 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "47cda2de-4a2b-49a5-a4a0-bdc715e41932")
-		(property "Reference" "#PWR089"
-			(at 134.62 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 135.128 129.286 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VP\""
-			(at 130.81 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "85b4aa4a-ca6d-4aa2-beed-91a7eb29b719")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
-					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -7764,7 +8118,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "71.9679k"
+		(property "Value" "71.967k"
 			(at 180.34 151.1299 0)
 			(effects
 				(font
@@ -7946,6 +8300,78 @@
 			(project "RP2350A_LogicAnalyzer_10"
 				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
 					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 234.95 102.87 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a071f82-fb39-46f3-a23c-a8a958c83ff0")
+		(property "Reference" "JP4"
+			(at 232.156 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 231.14 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+			(at 234.95 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 234.95 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 234.95 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ea5fea7-6707-4ea9-9764-a772ac98b90b")
+		)
+		(pin "3"
+			(uuid "b5d36f3a-23a6-465c-9247-781fb23e1be2")
+		)
+		(pin "2"
+			(uuid "a6009270-1e8a-48c3-8094-f997f111f8ef")
+		)
+		(instances
+			(project "RP2350A_LogicAnalyzer_10"
+				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
+					(reference "JP4")
 					(unit 1)
 				)
 			)
@@ -8405,7 +8831,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "40k"
+		(property "Value" "50k"
 			(at 177.8 43.1799 0)
 			(effects
 				(font
@@ -9141,6 +9567,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3VP")
+		(at 234.95 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9f3ef699-d18a-43fb-8841-298696bf8abf")
+		(property "Reference" "#PWR05"
+			(at 238.76 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 239.268 96.266 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VP\""
+			(at 234.95 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "221bd48c-88cf-4c09-b8e0-9dca59dc075a")
+		)
+		(instances
+			(project "RP2350A_LogicAnalyzer_10"
+				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CL10A106KP8NNNC:CL10A106KP8NNNC")
 		(at 118.11 95.25 90)
 		(unit 1)
@@ -9682,71 +10173,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3VP")
-		(at 128.27 34.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d5df6864-e9cf-49cb-aefd-9aa41cecafb3")
-		(property "Reference" "#PWR091"
-			(at 132.08 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 132.588 32.766 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VP\""
-			(at 128.27 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "04d7f7f7-73ba-4ca5-a0a4-bb6b3fb6054d")
-		)
-		(instances
-			(project "RP2350A_LogicAnalyzer_10"
-				(path "/afb538c3-bfc1-4978-b6c0-19cd07ca5c44/0b3fd798-06c6-4a55-9af1-90fcec68547b"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 176.53 88.9 180)
 		(unit 1)
@@ -9971,7 +10397,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "71.9679k"
+		(property "Value" "71.967k"
 			(at 179.07 101.5999 0)
 			(effects
 				(font

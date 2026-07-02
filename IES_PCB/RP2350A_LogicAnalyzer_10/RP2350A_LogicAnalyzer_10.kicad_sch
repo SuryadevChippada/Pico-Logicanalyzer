@@ -16297,6 +16297,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 267.97) (xy 104.14 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82c2d123-8de2-4902-bdd4-f0cacd85431d")
+	)
+	(wire
+		(pts
 			(xy 123.19 193.04) (xy 128.27 193.04)
 		)
 		(stroke
@@ -17197,13 +17207,13 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 270.51) (xy 127 270.51)
+			(xy 127 270.51) (xy 104.14 270.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b58588df-c78e-4575-812f-05278f2d85ff")
+		(uuid "b68b0626-a8cd-4edc-ac69-4fc3e47d80ff")
 	)
 	(wire
 		(pts
@@ -17894,16 +17904,6 @@
 			(type default)
 		)
 		(uuid "d83d79c2-5932-49ba-8c2c-b06fd837cb9c")
-	)
-	(wire
-		(pts
-			(xy 104.14 267.97) (xy 104.14 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8601402-ee74-4163-9d7a-5060f9889ad3")
 	)
 	(wire
 		(pts
@@ -26564,16 +26564,16 @@
 	)
 	(symbol
 		(lib_id "PPPC031LGBN-RC:PPPC031LGBN-RC")
-		(at 127 270.51 0)
+		(at 127 275.59 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "53e9eeed-7d49-42ca-b38d-41b458458188")
 		(property "Reference" "J1"
-			(at 140.97 271.7799 0)
+			(at 140.97 274.3201 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26582,7 +26582,7 @@
 			)
 		)
 		(property "Value" "PPPC031LGBN-RC"
-			(at 140.97 274.3199 0)
+			(at 140.97 271.7801 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -26591,7 +26591,7 @@
 			)
 		)
 		(property "Footprint" "Library:CONN_xPxC031LGBN-RC_SUL"
-			(at 127 270.51 0)
+			(at 127 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26601,7 +26601,7 @@
 			)
 		)
 		(property "Datasheet" "PPPC031LGBN-RC"
-			(at 127 270.51 0)
+			(at 127 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26611,7 +26611,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 270.51 0)
+			(at 127 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26620,7 +26620,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "digikey"
-			(at 127 270.51 0)
+			(at 127 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26629,7 +26629,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "PPPC031LGBN-RC"
-			(at 127 270.51 0)
+			(at 127 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -60,24 +60,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|175079100|104978200|bfc37ec0-0d1b-466b-b49f-be96d690371c|00000000-0000-0000-0000-000000000000",
-          "i changed it"
-        ],
-        [
-          "lib_footprint_mismatch|187375600|62471300|07bbca9b-2c42-4a19-923f-7e58cd8b1c48|00000000-0000-0000-0000-000000000000",
-          "i changed it"
-        ],
-        [
-          "lib_footprint_mismatch|187375800|144005300|7440fa46-ac6f-4969-887c-378ea1f5a5c8|00000000-0000-0000-0000-000000000000",
-          "i changed it"
-        ],
-        [
-          "lib_footprint_mismatch|187655200|102057200|c2e299e8-295b-47b1-8316-e1bfcd9ce6f0|00000000-0000-0000-0000-000000000000",
-          "i checked it"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
