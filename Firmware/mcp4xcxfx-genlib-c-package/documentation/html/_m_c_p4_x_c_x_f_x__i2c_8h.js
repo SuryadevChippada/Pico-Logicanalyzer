@@ -1,0 +1,35 @@
+var _m_c_p4_x_c_x_f_x__i2c_8h =
+[
+    [ "_MCP4XCXFX_I2C_INIT", "struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html", "struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t" ],
+    [ "_MCP4XCXFX_I2C_CONTEXT", "struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html", "struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t" ],
+    [ "DRV_I2C_HANDLE_INVALID", "_m_c_p4_x_c_x_f_x__i2c_8h.html#ad12d4cd1397e7365a99cf573b04cbf20", null ],
+    [ "MCP4XCXFX_I2C_TRANSFER_HANDLE_INVALID", "_m_c_p4_x_c_x_f_x__i2c_8h.html#aa39f35042d3ce04b401e47f598fa4be3", null ],
+    [ "DRV_I2C_HANDLE", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a0a0f03717e2e6421f823ec6ea6cd3776", null ],
+    [ "DRV_I2C_Open_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#afd9fb27608c3fe8a5fd5d4d506e779c9", null ],
+    [ "DRV_I2C_TransferEventHandlerSet_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a9d69cdf93b52c9f59449f46471a66704", null ],
+    [ "DRV_I2C_TransferSetup_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a38094d893e01034b606588615b96caa2", null ],
+    [ "DRV_I2C_TransferStatusGet_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a3ce977c32df03f018f6ec3d31dd8bc00", null ],
+    [ "DRV_I2C_WriteReadTransferAdd_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a3980561dd75382d76b1850bbb9cf3fe6", null ],
+    [ "DRV_I2C_WriteTransferAdd_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#af8d19d2de44ebd310cfa74d70e9d8c2d", null ],
+    [ "MCP4XCXFX_I2C_CONTEXT", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a8f3fdaa2754c7cd9c649f6958d49f72b", null ],
+    [ "MCP4XCXFX_I2C_CONTEXT_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#aa90c650aaccd947f696cc8f5bb577907", null ],
+    [ "MCP4XCXFX_I2C_INIT", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a8888119bb8e6ff6bfb34bba7ea659e4d", null ],
+    [ "MCP4XCXFX_I2C_INIT_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#ab0ef073c15e3c9062020aafcf65fa680", null ],
+    [ "MCP4XCXFX_I2C_TRANSFER_EVENT_HANDLER_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a7375c6b940e6b81b355eb7e53b7dd5f2", null ],
+    [ "MCP4XCXFX_I2C_TRANSFER_EVENT_P", "_m_c_p4_x_c_x_f_x__i2c_8h.html#aaea8bd86d0e5420be2e95175e6da1567", null ],
+    [ "MCP4XCXFX_I2C_TRANSFER_EVENT", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2", [
+      [ "MCP4XCXFX_I2C_TRANSFER_EVENT_PENDING", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2a6b613e28cce261702288cc6ab60c8519", null ],
+      [ "MCP4XCXFX_I2C_TRANSFER_EVENT_COMPLETE", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2a70adc265d89c411d4b82cccec6858bc6", null ],
+      [ "MCP4XCXFX_I2C_TRANSFER_EVENT_HANDLE_EXPIRED", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2a310e3ab8f7926d340abbde4477ef2fbf", null ],
+      [ "MCP4XCXFX_I2C_TRANSFER_EVENT_ERROR", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2ac1fd38dcfb08ace0673fcb70a063e99b", null ],
+      [ "MCP4XCXFX_I2C_TRANSFER_EVENT_HANDLE_INVALID", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2adbf71cbf519f2e6353ccd936610b6157", null ],
+      [ "MCP4XCXFX_I2C_TRANSFER_NO_EVENT", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2aaf80ed7e3974ff6db1362a6b50914e67", null ]
+    ] ],
+    [ "MCP4XCXFX_I2C_Initialize", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a4d9e08dd1a8c32e8fcf85b0b7bc31b0d", null ],
+    [ "MCP4XCXFX_I2C_TransferEventHandlerSet", "_m_c_p4_x_c_x_f_x__i2c_8h.html#ad27940373767719417ab875587593926", null ],
+    [ "MCP4XCXFX_I2C_TransferSetup", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a5496970892753d538b1f9bb487f39233", null ],
+    [ "MCP4XCXFX_I2C_TransferStatusGet", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a9742b04061c72f05f3f53fd7c221e198", null ],
+    [ "MCP4XCXFX_I2C_Write", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a8b0279f5502e383e55b1cd01f804a2d3", null ],
+    [ "MCP4XCXFX_I2C_WriteRead", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a62f8666d26e0491d44760020470cd881", null ],
+    [ "MCP4XCXFX_I2CDRV_EventHandler", "_m_c_p4_x_c_x_f_x__i2c_8h.html#a774acb7e6b869bd9e6124e50f7011f7c", null ]
+];

@@ -117,6 +117,7 @@ endif()
 target_link_libraries(LogicAnalyzer
         pico_stdlib
         hardware_dma
+        hardware_i2c
         hardware_pio
         hardware_clocks
         hardware_flash

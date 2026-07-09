@@ -1,0 +1,13 @@
+configName: default
+folderName: SAME51_mcp47_48_app
+format_version: v1.0
+frameworkPath: C:\Users\M50693\.mcc\HarmonyContent
+processor: ATSAME51J20A
+projectName: SAME51_mcp47_48_app
+settings:
+  PackageFilter: ''
+  FORCE_OPTIMIZATION: 'false'
+  GENERATE_BACKUP: 'true'
+  TRUSTZONE: 'false'
+  MERGE_STRATEGY: USER_ALL
+  DFPPath: SAME51_DFP\3.7.242

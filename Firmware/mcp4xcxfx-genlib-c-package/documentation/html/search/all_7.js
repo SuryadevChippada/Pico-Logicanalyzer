@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['i2caddress_0',['i2cAddress',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#ac22e1207f9d8a33dfb59f932892b0596',1,'_MCP4XCXFX_I2C_INIT::i2cAddress'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#ac22e1207f9d8a33dfb59f932892b0596',1,'_MCP4XCXFX_I2C_CONTEXT::i2cAddress']]],
+  ['i2cctxt_1',['i2cCtxt',['../union___m_c_p4_x_c_x_f_x___i_n_t_e_r_f_a_c_e___c_o_n_t_e_x_t.html#a3112a543fecbe84b2c20f885856e5b5a',1,'_MCP4XCXFX_INTERFACE_CONTEXT']]],
+  ['i2ceventcallbackregistered_2',['i2cEventCallbackRegistered',['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#add3100de80a6248428500748f5baeef2',1,'_MCP4XCXFX_I2C_CONTEXT']]],
+  ['i2chandle_3',['i2cHandle',['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#ab10f425eb6329f95b50a57cb2fe796e5',1,'_MCP4XCXFX_I2C_CONTEXT']]],
+  ['i2cinit_4',['i2cInit',['../union___m_c_p4_x_c_x_f_x___i_n_t_e_r_f_a_c_e___i_n_i_t.html#a44d0d22f92be7999a5eba579465abdfa',1,'_MCP4XCXFX_INTERFACE_INIT']]],
+  ['i2copen_5',['i2cOpen',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#ac5109215e18bd24d8e67e83b8fd1bc90',1,'_MCP4XCXFX_I2C_INIT']]],
+  ['i2ctransfercallbackset_6',['i2cTransferCallbackSet',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#a9d26f91fd3b4df2b5774a6e73a892f08',1,'_MCP4XCXFX_I2C_INIT::i2cTransferCallbackSet'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#a9d26f91fd3b4df2b5774a6e73a892f08',1,'_MCP4XCXFX_I2C_CONTEXT::i2cTransferCallbackSet']]],
+  ['i2ctransferhandle_7',['i2cTransferHandle',['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#a0ba9a0771dbecc5b6c636aeb1b8aef8e',1,'_MCP4XCXFX_I2C_CONTEXT']]],
+  ['i2ctransfersetup_8',['i2cTransferSetup',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#ae831bc2360398259b43a1da0322591bd',1,'_MCP4XCXFX_I2C_INIT::i2cTransferSetup'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#ae831bc2360398259b43a1da0322591bd',1,'_MCP4XCXFX_I2C_CONTEXT::i2cTransferSetup']]],
+  ['i2ctransferstatusget_9',['i2cTransferStatusGet',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#a13f5afcb06495b1e3893e8b9512e1a1e',1,'_MCP4XCXFX_I2C_INIT::i2cTransferStatusGet'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#a13f5afcb06495b1e3893e8b9512e1a1e',1,'_MCP4XCXFX_I2C_CONTEXT::i2cTransferStatusGet']]],
+  ['i2cwrite_10',['i2cWrite',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#ae57dd5af535ac4b2d02397eba842fdff',1,'_MCP4XCXFX_I2C_INIT::i2cWrite'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#ae57dd5af535ac4b2d02397eba842fdff',1,'_MCP4XCXFX_I2C_CONTEXT::i2cWrite']]],
+  ['i2cwriteread_11',['i2cWriteRead',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#a3c8e1b822dea00ae55f04e853311ae69',1,'_MCP4XCXFX_I2C_INIT::i2cWriteRead'],['../struct___m_c_p4_x_c_x_f_x___i2_c___c_o_n_t_e_x_t.html#a3c8e1b822dea00ae55f04e853311ae69',1,'_MCP4XCXFX_I2C_CONTEXT::i2cWriteRead']]],
+  ['if_5fctxt_12',['if_ctxt',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ae851628656cef8b81f2a95c3ba5d779c',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['if_5frxbuffer_13',['if_rxBuffer',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a32a842274f10a951b4b24407cccddae6',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['if_5fstatus_14',['if_status',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a3058529cc568fa96f548aaf17d091b5d',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['if_5ftxbuffer_15',['if_txBuffer',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#af9a067dda79d6651903fed95fbc10437',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['if_5ftype_16',['if_type',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ace1beb0385028af87495fe8ae732f7a4',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['interfaceinit_17',['interfaceInit',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___i_n_i_t.html#aaa645261532f29c27696dc4dd9e9ec5f',1,'_MCP4XCXFX_DEVICE_INIT']]]
+];

@@ -1,0 +1,26 @@
+var struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t =
+[
+    [ "ABORT_REQUESTED_FLAG", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ae37f3870b2db14368a10c24848528be2", null ],
+    [ "channels", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a295c584149fd3256339ccd4f8630fb15", null ],
+    [ "deviceEventStatus", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a4c411e606bc76d09138020199ba3123d", null ],
+    [ "deviceID", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ad885a6c0865f475192616e266cd62068", null ],
+    [ "gainCtrlNV_cache", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a2f3df2fa854f193b189f222c8130a46a", null ],
+    [ "if_ctxt", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ae851628656cef8b81f2a95c3ba5d779c", null ],
+    [ "if_rxBuffer", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a32a842274f10a951b4b24407cccddae6", null ],
+    [ "if_status", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a3058529cc568fa96f548aaf17d091b5d", null ],
+    [ "if_txBuffer", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#af9a067dda79d6651903fed95fbc10437", null ],
+    [ "if_type", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ace1beb0385028af87495fe8ae732f7a4", null ],
+    [ "lastErrorCode", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a5ae2142ce1979e786f6ab959c74b560d", null ],
+    [ "mutexProcState", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a6b3253d693fc3423e4b59d2658071db6", null ],
+    [ "NVtype", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a4d62dc2ce5a40f09989a11e96295a076", null ],
+    [ "outData", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a27f5c37ba83afa57c67938c5afcf2e87", null ],
+    [ "processError", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#af9fe11cce9db56ecd46e5d42542c580d", null ],
+    [ "processingState", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a989ba0fac02fc27ada28f8c5cdf5a96c", null ],
+    [ "resolution", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a5f9e3450b9bc72190dc6bfe50445486f", null ],
+    [ "stagingBytes", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a0d4e73c1fd1ba03183fc6da64f428867", null ],
+    [ "syncMode", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#af61c34eb24ae87ed9438e16c67411355", null ],
+    [ "userCallback", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#ab5bd4d8fbea122f3420b84c4271cce14", null ],
+    [ "userContext", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a832beaf7d8e8887a8cbc51a12407393c", null ],
+    [ "vRef_ext_mV", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a537bc02bf44e1797ef7412a91f6fde20", null ],
+    [ "vRef_int_mV", "struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#adc29bc23369f3a7a242fe9b6e251ac8b", null ]
+];

@@ -46,8 +46,8 @@
         #define INPUT_PIN_BASE 2
         #define COMPLEX_TRIGGER_OUT_PIN 0
         #define COMPLEX_TRIGGER_IN_PIN 1
-        #define GPIO_LED
-        #define LED_IO 25
+        #define RGB_LED
+        #define LED_IO 29
 
         #ifdef TURBO_MODE
             #define MAX_FREQ 200000000
@@ -66,9 +66,8 @@
         #define INPUT_PIN_BASE 2
         #define COMPLEX_TRIGGER_OUT_PIN 0
         #define COMPLEX_TRIGGER_IN_PIN 1
-        #define GPIO_LED
-        #define LED_IO 25
-
+        #define RGB_LED
+        #define LED_IO 29 
         #ifdef TURBO_MODE
             #define MAX_FREQ 200000000
             #define MAX_BLAST_FREQ 400000000
@@ -91,7 +90,7 @@
         #define MAX_FREQ 100000000
         #define MAX_BLAST_FREQ 200000000
         #define CAPTURE_BUFFER_SIZE (128 * 1024)
-        #define MAX_CHANNELS 24
+        #define MAX_CHANNELS 25
 
     #elif defined (BUILD_PICO_W_WIFI)
 
@@ -115,7 +114,7 @@
         #define INPUT_PIN_BASE 0
         #define COMPLEX_TRIGGER_OUT_PIN 17
         #define COMPLEX_TRIGGER_IN_PIN 18
-        #define WS2812_LED
+        #define WS2812_LED 
         #define LED_IO 16
 
         #ifdef TURBO_MODE

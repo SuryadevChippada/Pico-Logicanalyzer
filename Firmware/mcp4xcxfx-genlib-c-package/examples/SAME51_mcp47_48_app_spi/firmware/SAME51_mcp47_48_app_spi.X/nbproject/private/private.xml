@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/app.c</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/app_sensor_thread.c</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/app_sensor_thread.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/MCP4XCXFX_spi.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/MCP4XCXFX_i2c.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/MCP4XCXFX.c</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/config/default/driver/driver_common.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/config/default/system/system_module.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/config/default/driver/spi/drv_spi.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/config/default/system/system_common.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/config/default/system/system.h</file>
+            <file>file:/C:/MSLD/mcp4xcxfx-genlib-c/examples/SAME51_mcp47_48_app_spi/firmware/src/MCP4XCXFX.h</file>
+        </group>
+    </open-files>
+</project-private>

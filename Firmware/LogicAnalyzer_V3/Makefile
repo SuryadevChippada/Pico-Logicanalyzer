@@ -218,6 +218,30 @@ Event_Machine.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/Event_Machine.c.s
 .PHONY : Event_Machine.c.s
 
+FXL6408.obj: FXL6408.c.obj
+.PHONY : FXL6408.obj
+
+# target to build an object file
+FXL6408.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/FXL6408.c.obj
+.PHONY : FXL6408.c.obj
+
+FXL6408.i: FXL6408.c.i
+.PHONY : FXL6408.i
+
+# target to preprocess a source file
+FXL6408.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/FXL6408.c.i
+.PHONY : FXL6408.c.i
+
+FXL6408.s: FXL6408.c.s
+.PHONY : FXL6408.s
+
+# target to generate assembly for a file
+FXL6408.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/FXL6408.c.s
+.PHONY : FXL6408.c.s
+
 LogicAnalyzer.obj: LogicAnalyzer.c.obj
 .PHONY : LogicAnalyzer.obj
 
@@ -313,6 +337,54 @@ LogicAnalyzer_WiFi.s: LogicAnalyzer_WiFi.c.s
 LogicAnalyzer_WiFi.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer_WiFi.c.s
 .PHONY : LogicAnalyzer_WiFi.c.s
+
+MCP47FVB11.obj: MCP47FVB11.c.obj
+.PHONY : MCP47FVB11.obj
+
+# target to build an object file
+MCP47FVB11.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.obj
+.PHONY : MCP47FVB11.c.obj
+
+MCP47FVB11.i: MCP47FVB11.c.i
+.PHONY : MCP47FVB11.i
+
+# target to preprocess a source file
+MCP47FVB11.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.i
+.PHONY : MCP47FVB11.c.i
+
+MCP47FVB11.s: MCP47FVB11.c.s
+.PHONY : MCP47FVB11.s
+
+# target to generate assembly for a file
+MCP47FVB11.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.s
+.PHONY : MCP47FVB11.c.s
+
+MCP4XCXFX.obj: MCP4XCXFX.c.obj
+.PHONY : MCP4XCXFX.obj
+
+# target to build an object file
+MCP4XCXFX.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.obj
+.PHONY : MCP4XCXFX.c.obj
+
+MCP4XCXFX.i: MCP4XCXFX.c.i
+.PHONY : MCP4XCXFX.i
+
+# target to preprocess a source file
+MCP4XCXFX.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.i
+.PHONY : MCP4XCXFX.c.i
+
+MCP4XCXFX.s: MCP4XCXFX.c.s
+.PHONY : MCP4XCXFX.s
+
+# target to generate assembly for a file
+MCP4XCXFX.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.s
+.PHONY : MCP4XCXFX.c.s
 
 Shared_Buffers.obj: Shared_Buffers.c.obj
 .PHONY : Shared_Buffers.obj
@@ -1250,6 +1322,30 @@ home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c.s
 .PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c.s
 
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.obj: home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.obj
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.obj
+
+# target to build an object file
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.obj
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.obj
+
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.i: home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.i
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.i
+
+# target to preprocess a source file
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.i
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.i
+
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.s: home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.s
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.s
+
+# target to generate assembly for a file
+home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.s
+.PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.s
+
 home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.obj: home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.c.obj
 .PHONY : home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.obj
 
@@ -2179,6 +2275,9 @@ help:
 	@echo "... Event_Machine.obj"
 	@echo "... Event_Machine.i"
 	@echo "... Event_Machine.s"
+	@echo "... FXL6408.obj"
+	@echo "... FXL6408.i"
+	@echo "... FXL6408.s"
 	@echo "... LogicAnalyzer.obj"
 	@echo "... LogicAnalyzer.i"
 	@echo "... LogicAnalyzer.s"
@@ -2191,6 +2290,12 @@ help:
 	@echo "... LogicAnalyzer_WiFi.obj"
 	@echo "... LogicAnalyzer_WiFi.i"
 	@echo "... LogicAnalyzer_WiFi.s"
+	@echo "... MCP47FVB11.obj"
+	@echo "... MCP47FVB11.i"
+	@echo "... MCP47FVB11.s"
+	@echo "... MCP4XCXFX.obj"
+	@echo "... MCP4XCXFX.i"
+	@echo "... MCP4XCXFX.s"
 	@echo "... Shared_Buffers.obj"
 	@echo "... Shared_Buffers.i"
 	@echo "... Shared_Buffers.s"
@@ -2308,6 +2413,9 @@ help:
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.obj"
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.i"
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.s"
+	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.obj"
+	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.i"
+	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.s"
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.obj"
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.i"
 	@echo "... home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.s"

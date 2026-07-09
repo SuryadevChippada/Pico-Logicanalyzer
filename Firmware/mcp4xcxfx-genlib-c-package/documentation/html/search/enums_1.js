@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['mcp4xcxfx_5fdevice_5fchannelcount_0',['MCP4XCXFX_device_channelCount',['../group___m_c_p4_x_c_x_f_x___types.html#ga4cc54d7dd7ead45e3b201ff4ecb5bc73',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fdevice_5fchannelno_1',['MCP4XCXFX_device_channelNo',['../group___m_c_p4_x_c_x_f_x___types.html#ga33a1350edd21757d2a817e9b05bc9d56',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fdevice_5fid_2',['MCP4XCXFX_device_ID',['../group___m_c_p4_x_c_x_f_x___types.html#ga951cf6646df26e4d3995897b945e6d1e',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fdevice_5fnvtype_3',['MCP4XCXFX_device_NVtype',['../group___m_c_p4_x_c_x_f_x___types.html#ga32d5bb75c37dd323e6cf7c737ce4cc0e',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fdevice_5fresolution_4',['MCP4XCXFX_device_resolution',['../group___m_c_p4_x_c_x_f_x___types.html#ga84ff674a3d0b2d54c33de4308e0f0036',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fevent_5',['MCP4XCXFX_EVENT',['../group___m_c_p4_x_c_x_f_x___structs.html#ga026668487fa124b2b1c93cba4122eb08',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fgainctrlbit_6',['MCP4XCXFX_gainCtrlBit',['../group___m_c_p4_x_c_x_f_x___types.html#ga78e411abf23d9193a29c32605e1053b5',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fgen_5fcall_5fcmd_7',['MCP4XCXFX_Gen_call_cmd',['../group___m_c_p4_x_c_x_f_x___types.html#ga918e1e2eb0e328a888ddcc5202bbbeb4',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fi2c_5ftransfer_5fevent_8',['MCP4XCXFX_I2C_TRANSFER_EVENT',['../_m_c_p4_x_c_x_f_x__i2c_8h.html#a41c590e6c66f19f49de65cba8534c9c2',1,'MCP4XCXFX_i2c.h']]],
+  ['mcp4xcxfx_5finterface_5fevent_9',['MCP4XCXFX_INTERFACE_EVENT',['../group___m_c_p4_x_c_x_f_x___structs.html#ga2e5a9b54744f97307dcdab104f09fa9c',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5finterface_5ftype_10',['MCP4XCXFX_INTERFACE_TYPE',['../group___m_c_p4_x_c_x_f_x___types.html#ga1f8c623bcfbe9f2b6c116845aed69ce1',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5flckcfgbit_11',['MCP4XCXFX_LCKcfgBit',['../group___m_c_p4_x_c_x_f_x___types.html#ga105aebaf443c4200f5a7772ba79184bf',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5flckcfgbitaddr_12',['MCP4XCXFX_LCKcfgBitAddr',['../group___m_c_p4_x_c_x_f_x___types.html#ga9a02da71f2a98baa99b960b1afff72fa',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fregaddr_13',['MCP4XCXFX_regAddr',['../group___m_c_p4_x_c_x_f_x___types.html#ga53e0380870b752c32a2c31c3476f1851',1,'MCP4XCXFX.h']]],
+  ['mcp4xcxfx_5fspi_5ftransfer_5fevent_14',['MCP4XCXFX_SPI_TRANSFER_EVENT',['../_m_c_p4_x_c_x_f_x__spi_8h.html#a5bbffc258edddea97d42af444f2a2129',1,'MCP4XCXFX_spi.h']]],
+  ['mcp4xcxfx_5fwlckvalues_15',['MCP4XCXFX_WLCKValues',['../group___m_c_p4_x_c_x_f_x___types.html#gaa639bd34c0d24a06e9524f3dc619f5d5',1,'MCP4XCXFX.h']]]
+];

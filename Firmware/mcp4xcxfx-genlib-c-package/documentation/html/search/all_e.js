@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['salck_5fbit_0',['SALCK_BIT',['../group___m_c_p4_x_c_x_f_x___types.html#gga9a02da71f2a98baa99b960b1afff72faa184877d5a61dc74ee1c428a0207003f6',1,'MCP4XCXFX.h']]],
+  ['setup_1',['setup',['../struct___m_c_p4_x_c_x_f_x___i2_c___i_n_i_t.html#ae53243945ba1ef7d34be067d141bce27',1,'_MCP4XCXFX_I2C_INIT::setup'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#af3eab43fa5b30c4905f019a84a201ccb',1,'_MCP4XCXFX_SPI_INIT::setup']]],
+  ['spi_5fcs_5fpincontrol_5fp_2',['SPI_CS_PinControl_P',['../_m_c_p4_x_c_x_f_x__spi_8h.html#a129a224b4a9a10c1227176a0ebf04588',1,'MCP4XCXFX_spi.h']]],
+  ['spictxt_3',['spiCtxt',['../union___m_c_p4_x_c_x_f_x___i_n_t_e_r_f_a_c_e___c_o_n_t_e_x_t.html#a84c0574eac1e4c848d6d25640030a9af',1,'_MCP4XCXFX_INTERFACE_CONTEXT']]],
+  ['spidisablecs_4',['spiDisableCS',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#af7d1c57438a4fc4899fde49acc317102',1,'_MCP4XCXFX_SPI_INIT::spiDisableCS'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#af7d1c57438a4fc4899fde49acc317102',1,'_MCP4XCXFX_SPI_CONTEXT::spiDisableCS']]],
+  ['spienablecs_5',['spiEnableCS',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#a70f8ed00f3ff45118d762a8bed025649',1,'_MCP4XCXFX_SPI_INIT::spiEnableCS'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#a70f8ed00f3ff45118d762a8bed025649',1,'_MCP4XCXFX_SPI_CONTEXT::spiEnableCS']]],
+  ['spieventcallbackregistered_6',['spiEventCallbackRegistered',['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#ade536e7ad9a25c4be638bd9366eca88d',1,'_MCP4XCXFX_SPI_CONTEXT']]],
+  ['spihandle_7',['spiHandle',['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#a8fe6dd891e91019a9e11e0359e4ed2af',1,'_MCP4XCXFX_SPI_CONTEXT']]],
+  ['spiinit_8',['spiInit',['../union___m_c_p4_x_c_x_f_x___i_n_t_e_r_f_a_c_e___i_n_i_t.html#a0c0b32e7e2096f6e58033552939ad302',1,'_MCP4XCXFX_INTERFACE_INIT']]],
+  ['spiopen_9',['spiOpen',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#adb713add93cb48651445d6a443982e5c',1,'_MCP4XCXFX_SPI_INIT']]],
+  ['spiread_10',['spiRead',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#a4aed68c755f8beaabcd9a91624eab324',1,'_MCP4XCXFX_SPI_INIT::spiRead'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#a4aed68c755f8beaabcd9a91624eab324',1,'_MCP4XCXFX_SPI_CONTEXT::spiRead']]],
+  ['spitransfercallbackset_11',['spiTransferCallbackSet',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#af996b2b9e71d4f89cefec8ca12d085cc',1,'_MCP4XCXFX_SPI_INIT::spiTransferCallbackSet'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#af996b2b9e71d4f89cefec8ca12d085cc',1,'_MCP4XCXFX_SPI_CONTEXT::spiTransferCallbackSet']]],
+  ['spitransferhandle_12',['spiTransferHandle',['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#a3f09fefa6c459077ca9dc3f9ac810aa5',1,'_MCP4XCXFX_SPI_CONTEXT']]],
+  ['spitransfersetup_13',['spiTransferSetup',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#adc275c93e98535980d88f02f58d65ec1',1,'_MCP4XCXFX_SPI_INIT::spiTransferSetup'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#adc275c93e98535980d88f02f58d65ec1',1,'_MCP4XCXFX_SPI_CONTEXT::spiTransferSetup']]],
+  ['spitransferstatusget_14',['spiTransferStatusGet',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#af99a296673f2a52307279d04c293c8cb',1,'_MCP4XCXFX_SPI_INIT::spiTransferStatusGet'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#af99a296673f2a52307279d04c293c8cb',1,'_MCP4XCXFX_SPI_CONTEXT::spiTransferStatusGet']]],
+  ['spiwrite_15',['spiWrite',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#aa8dc0d2e54138caaeb0ffdb2846bbef3',1,'_MCP4XCXFX_SPI_INIT::spiWrite'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#aa8dc0d2e54138caaeb0ffdb2846bbef3',1,'_MCP4XCXFX_SPI_CONTEXT::spiWrite']]],
+  ['spiwriteread_16',['spiWriteRead',['../struct___m_c_p4_x_c_x_f_x___s_p_i___i_n_i_t.html#a86389301a0d36270b5d82553ac793ca3',1,'_MCP4XCXFX_SPI_INIT::spiWriteRead'],['../struct___m_c_p4_x_c_x_f_x___s_p_i___c_o_n_t_e_x_t.html#a86389301a0d36270b5d82553ac793ca3',1,'_MCP4XCXFX_SPI_CONTEXT::spiWriteRead']]],
+  ['stagingbytes_17',['stagingBytes',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#a0d4e73c1fd1ba03183fc6da64f428867',1,'_MCP4XCXFX_DEVICE_CONTEXT']]],
+  ['structures_18',['Register and Device Structures',['../group___m_c_p4_x_c_x_f_x___structs.html',1,'']]],
+  ['syncmode_19',['syncMode',['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___i_n_i_t.html#af61c34eb24ae87ed9438e16c67411355',1,'_MCP4XCXFX_DEVICE_INIT::syncMode'],['../struct___m_c_p4_x_c_x_f_x___d_e_v_i_c_e___c_o_n_t_e_x_t.html#af61c34eb24ae87ed9438e16c67411355',1,'_MCP4XCXFX_DEVICE_CONTEXT::syncMode']]]
+];

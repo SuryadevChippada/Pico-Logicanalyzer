@@ -1,7 +1,8 @@
 #ifndef __FXL6408_H__
 #define __FXL6408_H__
-    
 
+
+#include <stdint.h>
 #include "hardware/i2c.h"
 
 
@@ -38,7 +39,7 @@
 #define FXL6408_GPIO_INTERRUPT_NOT_ACTIVE 1
 
 /*************** GPIO ADDRESSES (for internal decoding)**************/
-enum FXL6408_GPIO{
+typedef enum FXL6408_GPIO{
     FXL6408_GPIO_0 = 0x01,
     FXL6408_GPIO_1 = 0x02,
     FXL6408_GPIO_2 = 0x04,
@@ -47,7 +48,7 @@ enum FXL6408_GPIO{
     FXL6408_GPIO_5 = 0x20,
     FXL6408_GPIO_6 = 0x40,
     FXL6408_GPIO_7 = 0x80
-};
+}FXL6408_GPIO_t;
 
 /************** FXL6408 REGISTER STATUS *************/
 
@@ -69,12 +70,12 @@ typedef struct fxl6408 {
 //needed for the signal analyzer
 
 uint8_t fxl6408_upload_settings(fxl6408_t *device);
-uint8_t fxl6408_download_settings(fxl6408_t *device);;
+uint8_t fxl6408_download_settings(fxl6408_t *device);
 uint8_t fxl6408_init(fxl6408_t *device);
 
-uint8_t fxl6408_set_pin_io_dir(fxl6408_t *device,uint8_t pin, uint8_t io_dir);
-uint8_t fxl6408_pin_write(fxl6408_t *device, uint8_t pin, uint8_t val);
-uint8_t fxl6408_pinRead(fxl6408_t *device,uint8_t pin);                         //reads pin data into device reg return value only indicates error
+uint8_t fxl6408_set_pin_io_dir(fxl6408_t *device, FXL6408_GPIO_t pin, uint8_t io_dir);
+uint8_t fxl6408_pin_write(fxl6408_t *device, FXL6408_GPIO_t pin, uint8_t val);
+uint8_t fxl6408_pinRead(fxl6408_t *device, FXL6408_GPIO_t pin);                         //reads pin data into device reg return value only indicates error
 
 uint8_t fxl6408_read_register(uint8_t* outputPointer, uint8_t regaddr);
 uint8_t fxl6408_write_register(uint8_t dataToWrite, uint8_t regaddr);
