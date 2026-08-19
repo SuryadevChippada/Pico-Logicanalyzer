@@ -171,6 +171,14 @@ namespace SharedDriver
             public byte loopCount;
             public byte measure;
             public byte captureMode;
+            public byte useConstantVoltage;
+            public UInt32 constantVoltageBank1;
+            public UInt32 constantVoltageBank2;
+            public UInt32 constantVoltageBank3;
+
+            public string arbitraryVoltageBank1;
+            public string arbitraryVoltageBank2;
+            public string arbitraryVoltageBank3;
         }
 
         [StructLayout(LayoutKind.Sequential)]

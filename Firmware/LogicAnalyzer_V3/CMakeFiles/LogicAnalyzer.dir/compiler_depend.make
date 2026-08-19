@@ -254,6 +254,7 @@ CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer.c.obj: LogicAnalyzer.c \
   LogicAnalyzer_Board_Settings.h \
   LogicAnalyzer_Capture.h \
   LogicAnalyzer_Structs.h \
+  LogicAnalyzer_W2812.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h
 
@@ -427,6 +428,7 @@ CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer_W2812.c.obj: LogicAnalyzer_W2812.c \
   /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
   /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
   LogicAnalyzer_Board_Settings.h \
+  LogicAnalyzer_W2812.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h
 
@@ -497,309 +499,4597 @@ CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer_WiFi.c.obj: LogicAnalyzer_WiFi.c \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h
 
-
-LogicAnalyzer_W2812.c:
-
-LogicAnalyzer_Capture.c:
-
-LogicAnalyzer_Capture.h:
-
-LogicAnalyzer_Board_Settings.h:
-
-LogicAnalyzer.pio.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/include/pico/unique_id.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/include/pico/multicore.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/include/hardware/i2c.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/uart.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/include/hardware/vreg.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/arm_acle.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/queue.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/include/hardware/dma.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_stdlib_headers/include/pico/stdlib.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/busctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/include/hardware/exception.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/busctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pio.h:
-
-Event_Machine.h:
-
-FXL6408.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Include/RP2350.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/include/hardware/flash.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sync.h:
-
-LogicAnalyzer_WiFi.c:
-
-Event_Machine.c:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/uart.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bus_ctrl.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h:
-
-generated/pico_base/pico/version.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/core_cm33.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:
-
-FXL6408.c:
-
-LogicAnalyzer.c:
-
-LogicAnalyzer_Structs.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/powman.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h:
-
-generated/pico_base/pico/config_autogen.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio_instructions.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/include/hardware/uart.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_gcc.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h:
-
-/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_version.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dma.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pio.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/powman.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/i2c.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/syscfg.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/i2c.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma_debug.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/syscfg.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/systick.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_compiler.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/armv8m_mpu.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h:
-
-/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h:
+CMakeFiles/LogicAnalyzer.dir/Shared_Buffers.c.obj: Shared_Buffers.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_stdlib_headers/include/pico/stdlib.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/include/hardware/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  LogicAnalyzer_Board_Settings.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/audio/audio_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/audio/audio_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_rt_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/hid/hid_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/hid/hid_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/midi/midi_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/midi/midi_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/msc/msc_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/msc/msc_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ecm_rndis_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ncm_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ncm_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/usbtmc/usbtmc_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/video/video_device.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/video/video_device.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_private.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/dcd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_control.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_control.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/dcd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/dcd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb_dpram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb_dpram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_private.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/claim.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/claim.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/critical_section.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/critical_section.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/lock_core.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/lock_core.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/mutex.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/mutex.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/sem.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/sem.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/time.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/time.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_time_adapter/include/pico/time_adapter.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/timeout_helper.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/timeout_helper.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/timeout_helper.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/datetime.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/datetime.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/datetime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_sigset.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timeval.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/sched.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/select.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/pheap.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/pheap.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/pheap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/queue.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/queue.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/queue.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/platform.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/platform.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sysinfo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/tbman.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Source/system_RP2350.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Source/system_RP2350.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_gcc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_version.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/core_cm33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/armv8m_mpu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Include/RP2350.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Include/system_RP2350.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/arm_acle.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_adc/adc.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_adc/adc.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/adc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/adc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_adc/include/hardware/adc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/boot_lock.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/boot_lock.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/clocks.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/clocks.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/include/hardware/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/divider.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/divider.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/include/hardware/divider.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/dma.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/dma.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dma.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/include/hardware/dma.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/exception.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/exception.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/include/hardware/exception.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/flash.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/flash.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/qmi.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/qmi.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/include/hardware/flash.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/timeout_helper.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/i2c.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/i2c.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/include/hardware/i2c.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/pio.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/pio.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio_instructions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/pll.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/pll.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/include/hardware/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/sync.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/sync.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/ticks.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/ticks.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/include/hardware/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/timer.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/timer.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/uart.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/uart.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/include/hardware/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/vreg.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/vreg.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/powman.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/powman.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/include/hardware/vreg.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/watchdog.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/watchdog.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/psm.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/psm.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/include/hardware/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/include/hardware/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/xosc.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/xosc.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/include/hardware/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_atomic/atomic.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_atomic/atomic.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_atomic/include/stdatomic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdatomic.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picobin_headers/include/boot/picobin.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picoboot_headers/include/boot/picoboot.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom_lock.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom_lock.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_clib_interface/newlib_interface.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_clib_interface/newlib_interface.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/include/pico/printf.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_sigset.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timeval.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/sched.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/select.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stat.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/times.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/unistd.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/time.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/unistd.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_cxx_options/new_delete.cpp.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_cxx_options/new_delete.cpp \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/c++config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/cpu_defines.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/os_defines.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/bits/std_abs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/cassert \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/cstdlib \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/pstl/pstl_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_divider/divider_compiler.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_divider/divider_compiler.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_divider_headers/include/pico/divider.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/include/hardware/divider.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_double/double_math.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_double/double_math.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/sf_table.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_double/include/pico/double.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/math.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb_dpram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include/pico/fix/rp2040_usb_device_enumeration.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_float/float_math.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_float/float_math.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/sf_table.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_float/include/pico/float.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/math.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/float.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_malloc/malloc.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_malloc/malloc.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_malloc/include/pico/malloc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/multicore.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/multicore.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/psm.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/include/pico/multicore.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/panic.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/panic.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/include/pico/printf.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/endian.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_sigset.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timeval.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/sched.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/select.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/timespec.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/unistd.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/unistd.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/printf.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/printf.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/include/pico/printf.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/float.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/runtime.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/runtime.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb_dpram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_clocks.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/include/hardware/pll.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/include/hardware/ticks.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/include/hardware/xosc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_standard_binary_info/standard_binary_info.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/code.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/structure.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/stdio.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/stdio.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/include/pico/printf.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio/driver.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/reset_interface.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/reset_interface.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_usb_reset_interface_headers/include/pico/usb_reset_interface.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/include/hardware/watchdog.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb/reset_interface.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/code.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/structure.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio/driver.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_usb_reset_interface_headers/include/pico/usb_reset_interface.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb/reset_interface.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/include/pico/unique_id.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdlib/stdlib.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdlib/stdlib.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/code.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/structure.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_stdlib_headers/include/pico/stdlib.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/include/hardware/uart.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+CMakeFiles/LogicAnalyzer.dir/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/unique_id.c.obj: /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/unique_id.c \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/include/hardware/flash.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/include/pico/unique_id.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+  /home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h
+
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/unique_id.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/reset_interface.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/stdio.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/code.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio/driver.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_standard_binary_info/standard_binary_info.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init_clocks.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/runtime.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/panic.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/multicore.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_malloc/include/pico/malloc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include/pico/fix/rp2040_usb_device_enumeration.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/math.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_double/include/pico/double.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/sf_table.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_divider_headers/include/pico/divider.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_divider/divider_compiler.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/pstl/pstl_config.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/cstdlib:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/cpu_defines.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/c++config.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/unistd.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/times.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stat.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/include/pico/printf.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_clib_interface/newlib_interface.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picoboot_headers/include/boot/picoboot.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/boot_picobin_headers/include/boot/picobin.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdatomic.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_atomic/include/stdatomic.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_atomic/atomic.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/xosc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/xosc.c:
 
 /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Include/system_RP2350.h:
 
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio/include/pico/stdio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/systick.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/syscfg.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma_debug.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/gpio.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/dma.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/i2c.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/midi/midi_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/syscfg.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/powman.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/i2c.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/time.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_version.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/string.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sem.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/scb.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/critical_section.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/include/hardware/divider.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_compiler.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb_option.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/cmsis_gcc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_rt_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/include/hardware/uart.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/unistd.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom.h:
+
+generated/pico_base/pico/config_autogen.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_pvt.h:
+
 /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/include/hardware/clocks.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/powman.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/config.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/m-profile/armv8m_mpu.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/boot_lock.c:
+
+LogicAnalyzer_Structs.h:
+
+LogicAnalyzer.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_time.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/bits/std_abs.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/watchdog.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Core/Include/core_cm33.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/exception.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/flash.c:
+
+generated/pico_base/pico/version.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/timer.h:
+
+LogicAnalyzer_W2812.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom_constants.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/select.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/stdio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/include/hardware/pll.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_float/float_math.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bus_ctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/defs.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb_dpram.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_stdint.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/uart.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/msc/msc_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/vreg.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dma.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/m33.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Include/RP2350.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/vendor/vendor_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/sync.c:
+
+Event_Machine.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_verify.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/busctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/psm.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pads_bank0.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/intctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/error.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/types.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/nvic.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/os_defines.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/sio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_cxx_options/new_delete.cpp:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h:
+
+Event_Machine.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/xosc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/runtime_init.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/assert.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_exception/include/hardware/exception.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/watchdog.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/clocks.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/config.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/interp.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/include/pico/platform/cpu_regs.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/accessctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_types.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_double/double_math.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_stdlib_headers/include/pico/stdlib.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/sem.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/busctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/assert.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/lock_core.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/ticks.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdint.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ncm_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/include/hardware/dma.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/mutex.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/features.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_ansi.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_binary_info/include/pico/binary_info/structure.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h:
+
+Shared_Buffers.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/time.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio_instructions.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_time_adapter/include/pico/time_adapter.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/io_bank0.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/queue.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/dreq.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/_newlib_version.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_base_headers/include/pico/types.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/arm_acle.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/c++/13.2.1/cassert:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/net/ecm_rndis_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/include/pico/timeout_helper.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_gpio/include/hardware/gpio_coproc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/pll.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_default_types.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/audio/audio_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_float/include/pico/float.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdio.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/reent.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/cdefs.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_base/include/hardware/address_mapped.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/m33.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/include/hardware/timer.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/datetime.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/include/hardware/pio.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/clocks.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/queue.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_vreg/include/hardware/vreg.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/newlib.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/include/hardware/irq.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/platform_defs.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/ieeefp.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_usb_reset_interface_headers/include/pico/usb_reset_interface.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/uart.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/include/hardware/i2c.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_intsup.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb/reset_interface.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/tusb_config.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_compiler.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync/include/hardware/sync.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_unique_id/include/pico/unique_id.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/bootrom_lock.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/osal/osal_pico.h:
+
+LogicAnalyzer_WiFi.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_sigset.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/include/hardware/claim.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/strings.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_locale.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/stdio_usb.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/include/pico/util/pheap.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/lock.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/string.h:
+
+LogicAnalyzer.pio.h:
+
+LogicAnalyzer_Board_Settings.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/tbman.h:
+
+LogicAnalyzer_Capture.h:
+
+LogicAnalyzer_Capture.c:
+
+LogicAnalyzer_W2812.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/adc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/dfu/dfu_device.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/alloca.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/dcd.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_printf/printf.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/hid/hid_device.c:
+
+FXL6408.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/usbtmc/usbtmc_device.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_clocks/clocks.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_mcu.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/video/video_device.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/inttypes.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/include/hardware/ticks.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/class/cdc/cdc_device.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_fifo.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdlib/stdlib.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/accessctrl.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_private.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/device/usbd_control.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/stdlib.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/io_bank0.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/usb.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_types.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/pheap.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timespec.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/usb.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/lib/gcc/arm-none-eabi/13.2.1/include/float.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_multicore/include/pico/multicore.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_divider/divider.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/stdlib.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/tusb.c:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/types.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_debug.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/hardware_claim/claim.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/critical_section.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_xosc/include/hardware/xosc.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/timespec.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/lock_core.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_irq/irq.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/mutex.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime/include/pico/runtime.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pads_bank0.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_flash/include/hardware/flash.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/_endian.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/time.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_time/timeout_helper.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_util/datetime.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_malloc/malloc.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/endian.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/timer.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/machine/time.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_types.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_pthreadtypes.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/_timeval.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/sched.h:
+
+/home/thomas/.pico-sdk/toolchain/13_2_Rel1/arm-none-eabi/include/sys/time.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/common/pico_sync/include/pico/sync.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/pico_platform/platform.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/cmsis/stub/CMSIS/Device/RP2350/Source/system_RP2350.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_i2c/i2c.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/sysinfo.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/lib/tinyusb/src/common/tusb_common.h:
+
+FXL6408.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_adc/adc.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_adc/include/hardware/adc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pll.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/qmi.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_dma/dma.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/qmi.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pio/pio.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/boards/include/boards/pico2.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_pll/pll.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_ticks/ticks.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/ticks.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/pio.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/adc.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_timer/timer.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_uart/uart.c:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/psm.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/watchdog.h:
+
+/home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_watchdog/include/hardware/watchdog.h:

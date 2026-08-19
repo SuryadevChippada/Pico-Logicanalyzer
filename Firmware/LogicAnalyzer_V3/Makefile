@@ -338,54 +338,6 @@ LogicAnalyzer_WiFi.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer_WiFi.c.s
 .PHONY : LogicAnalyzer_WiFi.c.s
 
-MCP47FVB11.obj: MCP47FVB11.c.obj
-.PHONY : MCP47FVB11.obj
-
-# target to build an object file
-MCP47FVB11.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.obj
-.PHONY : MCP47FVB11.c.obj
-
-MCP47FVB11.i: MCP47FVB11.c.i
-.PHONY : MCP47FVB11.i
-
-# target to preprocess a source file
-MCP47FVB11.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.i
-.PHONY : MCP47FVB11.c.i
-
-MCP47FVB11.s: MCP47FVB11.c.s
-.PHONY : MCP47FVB11.s
-
-# target to generate assembly for a file
-MCP47FVB11.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP47FVB11.c.s
-.PHONY : MCP47FVB11.c.s
-
-MCP4XCXFX.obj: MCP4XCXFX.c.obj
-.PHONY : MCP4XCXFX.obj
-
-# target to build an object file
-MCP4XCXFX.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.obj
-.PHONY : MCP4XCXFX.c.obj
-
-MCP4XCXFX.i: MCP4XCXFX.c.i
-.PHONY : MCP4XCXFX.i
-
-# target to preprocess a source file
-MCP4XCXFX.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.i
-.PHONY : MCP4XCXFX.c.i
-
-MCP4XCXFX.s: MCP4XCXFX.c.s
-.PHONY : MCP4XCXFX.s
-
-# target to generate assembly for a file
-MCP4XCXFX.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/LogicAnalyzer.dir/build.make CMakeFiles/LogicAnalyzer.dir/MCP4XCXFX.c.s
-.PHONY : MCP4XCXFX.c.s
-
 Shared_Buffers.obj: Shared_Buffers.c.obj
 .PHONY : Shared_Buffers.obj
 
@@ -2290,12 +2242,6 @@ help:
 	@echo "... LogicAnalyzer_WiFi.obj"
 	@echo "... LogicAnalyzer_WiFi.i"
 	@echo "... LogicAnalyzer_WiFi.s"
-	@echo "... MCP47FVB11.obj"
-	@echo "... MCP47FVB11.i"
-	@echo "... MCP47FVB11.s"
-	@echo "... MCP4XCXFX.obj"
-	@echo "... MCP4XCXFX.i"
-	@echo "... MCP4XCXFX.s"
 	@echo "... Shared_Buffers.obj"
 	@echo "... Shared_Buffers.i"
 	@echo "... Shared_Buffers.s"

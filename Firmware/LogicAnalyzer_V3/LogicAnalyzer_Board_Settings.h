@@ -22,7 +22,7 @@
     //If defined, the onboard led is a led connected to a CYGW module (for the Pico W)
     //#define CYGW_LED
     //If defined, the onboard led is a RGB led connected to a GPIO
-    //#define WS2812_LED
+    #define WS2812_LED
     //Defines the used GPIO used for the GPIO and WS2812 led types
     //#define LED_IO 25
     //If defined enables the Pico W WiFi module

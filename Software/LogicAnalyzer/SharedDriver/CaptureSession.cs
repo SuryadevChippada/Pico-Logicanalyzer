@@ -28,6 +28,16 @@ namespace SharedDriver
         public bool TriggerInverted { get; set; }
         public int TriggerBitCount { get; set; }
         public ushort TriggerPattern { get; set; }
+        // Voltage settings
+        public bool UseConstantVoltage { get; set; }
+
+        public uint ConstantVoltageBank1 { get; set; }
+        public uint ConstantVoltageBank2 { get; set; }
+        public uint ConstantVoltageBank3 { get; set; }
+
+        public string? ArbitraryVoltageBank1File { get; set; }
+        public string? ArbitraryVoltageBank2File { get; set; }
+        public string? ArbitraryVoltageBank3File { get; set; }
 
         public CaptureSession Clone()
         {

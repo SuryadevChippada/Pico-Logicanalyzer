@@ -143,4 +143,5 @@ CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer.c.obj: \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_boot_lock/include/hardware/boot_lock.h \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/bootram.h \
- /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h
+ /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/bootram.h \
+ /mnt/46B2645D16CCAAF4/IES_StHK/Pico_Analyzer/pico-logicanalyzer/Firmware/LogicAnalyzer_V3/LogicAnalyzer_W2812.h

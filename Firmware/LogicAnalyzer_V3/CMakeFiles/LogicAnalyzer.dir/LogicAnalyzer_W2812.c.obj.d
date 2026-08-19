@@ -65,4 +65,5 @@ CMakeFiles/LogicAnalyzer.dir/LogicAnalyzer_W2812.c.obj: \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/hardware_resets/include/hardware/resets.h \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_structs/include/hardware/structs/resets.h \
  /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2350/hardware_regs/include/hardware/regs/resets.h \
- /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h
+ /home/thomas/.pico-sdk/sdk/2.0.0/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+ /mnt/46B2645D16CCAAF4/IES_StHK/Pico_Analyzer/pico-logicanalyzer/Firmware/LogicAnalyzer_V3/LogicAnalyzer_W2812.h

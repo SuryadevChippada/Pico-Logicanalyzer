@@ -510,9 +510,10 @@ namespace SharedDriver
 
         private CaptureRequest ComposeRequest(CaptureSession session, int requestedSamples, CaptureMode mode)
         {
+            CaptureRequest request;
             if (session.TriggerType == TriggerType.Edge || session.TriggerType == TriggerType.Blast)
             {
-                CaptureRequest request = new CaptureRequest
+                request = new CaptureRequest
                 {
                     triggerType = (byte)(session.TriggerType),
                     trigger = (byte)session.TriggerChannel,
@@ -529,8 +530,6 @@ namespace SharedDriver
 
                 for (int buc = 0; buc < session.CaptureChannels.Length; buc++)
                     request.channels[buc] = (byte)session.CaptureChannels[buc].ChannelNumber;
-
-                return request;
             }
             else
             {
@@ -539,7 +538,7 @@ namespace SharedDriver
                 double delayPeriod = (1.0 / MaxFrequency) * 1000000000.0 * delay;
                 int offset = (int)(Math.Round((delayPeriod / samplePeriod) + 0.3, 0));
 
-                CaptureRequest request = new CaptureRequest
+                request = new CaptureRequest
                 {
                     triggerType = (byte)(session.TriggerType),
                     trigger = (byte)session.TriggerChannel,
@@ -556,8 +555,29 @@ namespace SharedDriver
                 for (int buc = 0; buc < session.CaptureChannels.Length; buc++)
                     request.channels[buc] = (byte)session.CaptureChannels[buc].ChannelNumber;
 
-                return request;
+
             }
+            request.useConstantVoltage = session.UseConstantVoltage ? (byte)1 : (byte)0;
+            if(request.useConstantVoltage == 1){
+                request.constantVoltageBank1 = session.ConstantVoltageBank1;
+                request.constantVoltageBank2 = session.ConstantVoltageBank2;
+                request.constantVoltageBank3 = session.ConstantVoltageBank3;
+                request.arbitraryVoltageBank1 = "\r";
+                request.arbitraryVoltageBank2 = "\r";
+                request.arbitraryVoltageBank3 = "\r";
+            }
+            else
+            {
+                request.constantVoltageBank1 = 0;
+                request.constantVoltageBank2 = 0;
+                request.constantVoltageBank3 = 0;
+                request.arbitraryVoltageBank1 = string.IsNullOrEmpty(session.ArbitraryVoltageBank1File) ? null : File.ReadAllText(session.ArbitraryVoltageBank1File);
+                request.arbitraryVoltageBank2 = string.IsNullOrEmpty(session.ArbitraryVoltageBank2File) ? null : File.ReadAllText(session.ArbitraryVoltageBank2File);
+                request.arbitraryVoltageBank3 = string.IsNullOrEmpty(session.ArbitraryVoltageBank3File) ? null : File.ReadAllText(session.ArbitraryVoltageBank3File);
+            }
+                       
+
+            return request;
         }
 
         private bool ValidateSettings(CaptureSession session, int requestedSamples)

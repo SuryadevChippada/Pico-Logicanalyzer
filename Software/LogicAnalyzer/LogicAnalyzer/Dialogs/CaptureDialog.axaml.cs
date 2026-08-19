@@ -28,6 +28,13 @@ namespace LogicAnalyzer.Dialogs
         RadioButton[] triggerChannels;
         CaptureLimits limits;
         AnalyzerDriverBase driver;
+        int constantVoltageBank1;
+        int constantVoltageBank2;
+        int constantVoltageBank3;
+
+        string? arbitraryVoltageBank1File;
+        string? arbitraryVoltageBank2File;
+        string? arbitraryVoltageBank3File;
 
         Color lowJitter = new Color(255, 27, 128, 5);
         Color mediumJitter = new Color(255, 163, 81, 10);
@@ -56,6 +63,8 @@ namespace LogicAnalyzer.Dialogs
             rbTriggerTypeEdge.IsCheckedChanged += rbTriggerTypeEdge_CheckedChanged;
             nudFrequency.ValueChanged += NudFrequency_ValueChanged;
             ckBlast.IsCheckedChanged += ckBlast_CheckedChanged;
+            rbConstantVoltage.Checked += VoltageMode_CheckedChanged;
+            rbArbitraryVoltage.Checked += VoltageMode_CheckedChanged;
             
         }
 
@@ -567,6 +576,29 @@ namespace LogicAnalyzer.Dialogs
             settings.MeasureBursts = measure;
             settings.TriggerInverted = ckNegativeTrigger.IsChecked == true;
             settings.CaptureChannels = channelsToCapture.ToArray();
+
+            settings.UseConstantVoltage = rbConstantVoltage.IsChecked == true;
+
+            if (settings.UseConstantVoltage)
+            {
+                settings.ConstantVoltageBank1 = checked((uint)(nudVoltageBank1.Value ?? 0));
+                settings.ConstantVoltageBank2 = checked((uint)(nudVoltageBank2.Value ?? 0));
+                settings.ConstantVoltageBank3 = checked((uint)(nudVoltageBank3.Value ?? 0));
+
+                settings.ArbitraryVoltageBank1File = null;
+                settings.ArbitraryVoltageBank2File = null;
+                settings.ArbitraryVoltageBank3File = null;
+            }
+            else
+            {
+                settings.ConstantVoltageBank1 = 0;
+                settings.ConstantVoltageBank2 = 0;
+                settings.ConstantVoltageBank3 = 0;
+                //write path to arbitrary voltage files to settings
+                settings.ArbitraryVoltageBank1File = arbitraryVoltageBank1File;
+                settings.ArbitraryVoltageBank2File = arbitraryVoltageBank2File;
+                settings.ArbitraryVoltageBank3File = arbitraryVoltageBank3File;
+            }
             
             File.WriteAllText(settingsFile, JsonConvert.SerializeObject(settings));
             SelectedSettings = settings;
@@ -692,6 +724,69 @@ namespace LogicAnalyzer.Dialogs
 
                 ckBurst.IsEnabled = true;
             }
+        }
+
+        
+
+        private async Task<string?> SelectVoltageFileAsync()
+        {
+            var dialog = new OpenFileDialog
+            {
+                Title = "Select voltage curve description",
+                AllowMultiple = false,
+                Filters =
+                {
+                    new FileDialogFilter { Name = "Voltage curve", Extensions = { "txt", "csv", "json", "volt" } },
+                    new FileDialogFilter { Name = "All files", Extensions = { "*" } }
+                }
+            };
+
+            var result = await dialog.ShowAsync(this);
+
+            if (result == null || result.Length == 0)
+                return null;
+
+            return result[0];
+        }
+
+
+        private async void SelectVoltageFileBank1_Click(object? sender, RoutedEventArgs e)
+        {
+            var file = await SelectVoltageFileAsync();
+
+            if (file != null)
+            {
+                arbitraryVoltageBank1File = file;
+                txtVoltageFileBank1.Text = Path.GetFileName(file);
+            }
+        }
+
+        private async void SelectVoltageFileBank2_Click(object? sender, RoutedEventArgs e)
+        {
+            var file = await SelectVoltageFileAsync();
+
+            if (file != null)
+            {
+                arbitraryVoltageBank2File = file;
+                txtVoltageFileBank2.Text = Path.GetFileName(file);
+            }
+        }
+
+        private async void SelectVoltageFileBank3_Click(object? sender, RoutedEventArgs e)
+        {
+            var file = await SelectVoltageFileAsync();
+
+            if (file != null)
+            {
+                arbitraryVoltageBank3File = file;
+                txtVoltageFileBank3.Text = Path.GetFileName(file);
+            }
+        }
+
+        private void VoltageMode_CheckedChanged(object? sender, RoutedEventArgs e)
+        {
+            pnlConstantVoltage.IsVisible = rbConstantVoltage.IsChecked == true;
+            pnlArbitraryVoltage.IsVisible = rbArbitraryVoltage.IsChecked == true;
         }
     }
 }
