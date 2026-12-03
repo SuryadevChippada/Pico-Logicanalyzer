@@ -6,7 +6,7 @@
         x:Class="LogicAnalyzer.Dialogs.SignalOutputDialog"
         Title="Banks and signal output"
         Background="#383838" Icon="/Assets/Ico40.ico"
-        Width="720" Height="640" MinWidth="600" MinHeight="500"
+        Width="720" Height="760" MinWidth="600" MinHeight="600"
         WindowStartupLocation="CenterOwner">
 
   <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="15">

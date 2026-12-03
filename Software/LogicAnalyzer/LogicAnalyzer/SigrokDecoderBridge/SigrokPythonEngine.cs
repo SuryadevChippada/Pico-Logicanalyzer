@@ -124,7 +124,8 @@ namespace SigrokDecoderBridge
 
         private static void Log(string message)
         {
-            File.AppendAllText("PythonInitLog.txt", $"{DateTime.Now.ToShortDateString()} {DateTime.Now.ToShortTimeString()} -> {message}" + Environment.NewLine);
+            //The working directory may be read-only (macOS apps start in /), logging must never abort the init
+            try { File.AppendAllText("PythonInitLog.txt", $"{DateTime.Now.ToShortDateString()} {DateTime.Now.ToShortTimeString()} -> {message}" + Environment.NewLine); } catch (IOException) { } catch (UnauthorizedAccessException) { }
         }
 
         public static void EnsureDestroyed()
