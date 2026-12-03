@@ -239,3 +239,17 @@ LOCK:
 ;LOCK:
 
 ;    jmp LOCK                    ;block program
+;--------------------------------------------------------------------------------------------
+.program SIGNAL_OUT
+
+;Signal generation: outputs one 32 bit sample word per period (autopull, bit 0 = channel 1).
+;Y holds the extra delay, one sample takes Y + 3 cycles.
+
+.wrap_target
+
+    out pins 32                 ;output sample (only the configured OUT pins change)
+    mov x, y                    ;reload delay
+DELAY:
+    jmp x-- DELAY               ;wait
+
+.wrap

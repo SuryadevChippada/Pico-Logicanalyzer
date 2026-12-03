@@ -36,6 +36,11 @@
     //Defines the maximum frequency for the capture in blast mode
     //#define MAX_BLAST_FREQ 400000000
     //
+    //If defined the board has the IES I2C breakout (FXL6408 + DAC43204) for bank voltage and direction
+    //#define HAS_BANK_HAL
+    //I2C bus used by the bank HAL
+    //#define I2C_PORT i2c1 / SDA_PIN / SCL_PIN
+    //
     //If the board supports TURBO mode (400Mhz overclock) then you can define two sets of frequencies using
     //#ifdef TURBO_MODE / #else / #endif
     
@@ -68,6 +73,30 @@
         #define COMPLEX_TRIGGER_IN_PIN 1
         #define RGB_LED
         #define LED_IO 29 
+        #ifdef TURBO_MODE
+            #define MAX_FREQ 200000000
+            #define MAX_BLAST_FREQ 400000000
+        #else
+            #define MAX_FREQ 100000000
+            #define MAX_BLAST_FREQ 200000000
+        #endif
+        #define CAPTURE_BUFFER_SIZE (128 * 3 * 1024)
+        #define MAX_CHANNELS 24
+
+    #elif defined (BUILD_IES)
+
+        //IES board rev 10: RP2350A, channels on GPIO2-25, 3 TXV0108 banks, I2C breakout on I2C1
+        #define BOARD_NAME "IES"
+        #define SUPPORTS_COMPLEX_TRIGGER
+        #define INPUT_PIN_BASE 2
+        #define COMPLEX_TRIGGER_OUT_PIN 0
+        #define COMPLEX_TRIGGER_IN_PIN 1
+        #define RGB_LED
+        #define LED_IO 29
+        #define HAS_BANK_HAL
+        #define I2C_PORT i2c1
+        #define SDA_PIN 26
+        #define SCL_PIN 27
         #ifdef TURBO_MODE
             #define MAX_FREQ 200000000
             #define MAX_BLAST_FREQ 400000000

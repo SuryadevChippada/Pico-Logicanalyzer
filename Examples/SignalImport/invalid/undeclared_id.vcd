@@ -1,0 +1,7 @@
+$timescale 1ns $end
+$var wire 1 ! clk $end
+$enddefinitions $end
+#0
+0!
+#10
+1"

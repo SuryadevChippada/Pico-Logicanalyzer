@@ -18,6 +18,9 @@
           <Separator/>
           <MenuItem Header="_Exit" Name="mnuExit"/>
         </MenuItem>
+      <MenuItem Header="Device" IsEnabled="False" Name="mnuDevice">
+        <MenuItem Header="Banks and signal output..." Name="mnuSignalOutput"></MenuItem>
+      </MenuItem>
       <MenuItem Header="Network settings" IsEnabled="False" Name="mnuSettings">
         <MenuItem Header="Update network settings" Name="mnuNetSettings"></MenuItem>
       </MenuItem>

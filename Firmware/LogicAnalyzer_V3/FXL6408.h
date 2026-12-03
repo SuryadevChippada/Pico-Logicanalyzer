@@ -3,15 +3,30 @@
 
 
 #include <stdint.h>
+#include "LogicAnalyzer_Board_Settings.h"
 #include "hardware/i2c.h"
 
 
 /************** Device I2C DATA ************/
 
+//Defaults match the IES board rev 10 (ADDR pulled low, I2C1 on GPIO26/27).
+//A board block in LogicAnalyzer_Board_Settings.h can override them.
+#ifndef FXL6408_I2C_ADDRESS
 #define FXL6408_I2C_ADDRESS         0x43
+#endif
+#ifndef I2C_PORT
 #define I2C_PORT i2c1
+#endif
+#ifndef SDA_PIN
 #define SDA_PIN 26
+#endif
+#ifndef SCL_PIN
 #define SCL_PIN 27
+#endif
+//Per-transfer timeout, a missing or stuck device must never block the firmware
+#define FXL6408_I2C_TIMEOUT_US      2000
+//Expected value of the device ID bits (7:5) in register 0x01
+#define FXL6408_DEVICE_ID           0xA0
 
 /**************** Device Register *************/
 #define FXL6408_DEVICE_ID_AND_CTRL_REG  0x01
@@ -66,16 +81,17 @@ typedef struct fxl6408 {
 } fxl6408_t;
 
 
+//All functions returning uint8_t return 0 on success and non-zero on error (except pinRead).
 //This is just a simple library without usage of the input-irq line, as only outputs are 
 //needed for the signal analyzer
 
 uint8_t fxl6408_upload_settings(fxl6408_t *device);
 uint8_t fxl6408_download_settings(fxl6408_t *device);
-uint8_t fxl6408_init(fxl6408_t *device);
+uint8_t fxl6408_init(fxl6408_t *device, uint8_t output_mask, uint8_t output_state);
 
 uint8_t fxl6408_set_pin_io_dir(fxl6408_t *device, FXL6408_GPIO_t pin, uint8_t io_dir);
 uint8_t fxl6408_pin_write(fxl6408_t *device, FXL6408_GPIO_t pin, uint8_t val);
-uint8_t fxl6408_pinRead(fxl6408_t *device, FXL6408_GPIO_t pin);                         //reads pin data into device reg return value only indicates error
+uint8_t fxl6408_pinRead(fxl6408_t *device, FXL6408_GPIO_t pin);                         //returns the pin level (0/1), 0xFF on bus error
 
 uint8_t fxl6408_read_register(uint8_t* outputPointer, uint8_t regaddr);
 uint8_t fxl6408_write_register(uint8_t dataToWrite, uint8_t regaddr);

@@ -1,0 +1,26 @@
+$date generated example $end
+$version pico-logicanalyzer examples $end
+$timescale 1us $end
+$scope module top $end
+$var wire 1 ! ch1 $end
+$var wire 1 " ch2 $end
+$var wire 1 # ch3 $end
+$var wire 1 $ ch4 $end
+$var wire 1 % ch5 $end
+$var wire 1 & ch6 $end
+$var wire 1 ' ch7 $end
+$var wire 1 ( ch8 $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+0%
+0&
+0'
+0(
+$end
+#64

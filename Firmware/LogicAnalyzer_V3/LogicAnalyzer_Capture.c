@@ -61,6 +61,8 @@ static exception_handler_t oldSysTickHandler;
     const uint8_t pinMap[] = {2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,26,27,28,COMPLEX_TRIGGER_IN_PIN};  
 #elif defined (BUILD_PICO_2)
     const uint8_t pinMap[] = {2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,26,27,28,COMPLEX_TRIGGER_IN_PIN};  
+#elif defined (BUILD_IES)
+    const uint8_t pinMap[] = {2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,COMPLEX_TRIGGER_IN_PIN};
 #elif defined (BUILD_PICO_W)
     const uint8_t pinMap[] = {2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,26,27,28,COMPLEX_TRIGGER_IN_PIN};
 #elif defined (BUILD_PICO_W_WIFI)
@@ -401,7 +403,7 @@ void simple_capture_completed()
 
     if(timestampIndex)
     {
-#if defined(BUILD_PICO_2)
+#if defined(BUILD_PICO_2) || defined(BUILD_IES)
         EPPB->NMI_MASK0 = 0;
 #else
         syscfg_hw->proc0_nmi_mask = 0;
@@ -1163,7 +1165,7 @@ bool StartCaptureSimple(uint32_t freq, uint32_t preLength, uint32_t postLength, 
 
         //syscfg_hw->proc0_nmi_mask = 1 << PIO0_IRQ_1;
         
-#if defined(BUILD_PICO_2)
+#if defined(BUILD_PICO_2) || defined(BUILD_IES)
         EPPB->NMI_MASK0 = 1 << PIO0_IRQ_1;
 #else
         syscfg_hw->proc0_nmi_mask = 1 << PIO0_IRQ_1;

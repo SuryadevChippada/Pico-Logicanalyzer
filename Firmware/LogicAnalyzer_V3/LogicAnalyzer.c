@@ -12,6 +12,8 @@
 #include "LogicAnalyzer.pio.h"
 #include "LogicAnalyzer_Structs.h"
 #include "LogicAnalyzer_Capture.h"
+#include "LogicAnalyzer_Banks.h"
+#include "LogicAnalyzer_SignalGen.h"
 #include "hardware/structs/syscfg.h"
 #include "hardware/structs/systick.h"
 #include "tusb.h"
@@ -81,10 +83,10 @@
     #define LED_OFF() send_rgb(0,0,32)
 #endif
 
-//Buffer used to store received data
-uint8_t messageBuffer[128];
+//Buffer used to store received data (escaped frames, signal upload chunks need up to ~270 bytes)
+uint8_t messageBuffer[512];
 //Position in the buffer
-uint8_t bufferPos = 0;
+uint16_t bufferPos = 0;
 //Capture status
 bool capturing = false;
 
@@ -198,6 +200,21 @@ void cdc_transfer(unsigned char* data, int len)
     }
 }
 
+static uint16_t read16(const uint8_t* p) { return p[0] | (p[1] << 8); }
+static uint32_t read32(const uint8_t* p) { return p[0] | (p[1] << 8) | (p[2] << 16) | ((uint32_t)p[3] << 24); }
+
+/// @brief Sends the response for a bank HAL operation
+static void sendBankResult(BANK_RESULT result, const char* okResponse, bool toWiFi)
+{
+    switch(result)
+    {
+        case BANK_OK: sendResponse(okResponse, toWiFi); break;
+        case BANK_ERR_PARAM: sendResponse("ERR_PARAM\n", toWiFi); break;
+        case BANK_ERR_DEVICE: sendResponse("ERR_NO_DEVICE\n", toWiFi); break;
+        default: sendResponse("ERR_UNSUPPORTED\n", toWiFi); break;
+    }
+}
+
 /// @brief Processes data received from the host application
 /// @param data The received data
 /// @param length Length of the data
@@ -214,7 +231,7 @@ void processData(uint8_t* data, uint length, bool fromWiFi)
             bufferPos = 0;
         else if(bufferPos == 2 && messageBuffer[1] != 0xAA) //If we have stored the second byte and it is not 0xAA restart reception
             bufferPos = 0;
-        else if(bufferPos >= 256) //Have we overflowed the buffer? then inform to the host and restart reception
+        else if(bufferPos >= sizeof(messageBuffer)) //Have we overflowed the buffer? then inform to the host and restart reception
         {
             sendResponse("ERR_MSG_OVERFLOW\n", fromWiFi);
             bufferPos = 0;
@@ -239,6 +256,10 @@ void processData(uint8_t* data, uint length, bool fromWiFi)
 
                     dest++;
                 }
+
+                //Unescaped frame: 0x55 0xAA cmd payload... 0xAA 0x55
+                uint8_t* payload = &messageBuffer[3];
+                int payloadLength = dest - 5;
 
                 switch(messageBuffer[2]) //Check the command we received
                 {
@@ -269,6 +290,22 @@ void processData(uint8_t* data, uint length, bool fromWiFi)
                         req = (CAPTURE_REQUEST*)&messageBuffer[3]; //Get the request pointer
                         
                         bool started = false;
+
+                        //Never capture on channels the device is driving
+                        for(int buc = 0; buc < req->channelCount && buc < 24; buc++)
+                        {
+                            if(banks_channel_is_output(req->channels[buc]))
+                            {
+                                req->channelCount = 0;
+                                break;
+                            }
+                        }
+
+                        if(req->channelCount == 0)
+                        {
+                            sendResponse("CAPTURE_ERROR\n", fromWiFi);
+                            break;
+                        }
 
                         #ifdef SUPPORTS_COMPLEX_TRIGGER
 
@@ -386,6 +423,86 @@ void processData(uint8_t* data, uint length, bool fromWiFi)
                         LED_ON();
                         break;
 
+                    //New commands (protocol V6_1), see Firmware/PROTOCOL.md. Payload integers are little endian.
+                    //"payload" is the unescaped data between the command byte and the stop condition.
+
+                    case 7: //Set bank voltages: 3 x uint16 millivolts, 0 = keep current value
+                        {
+                            if(payloadLength != 6)
+                            {
+                                sendResponse("ERR_PARAM\n", fromWiFi);
+                                break;
+                            }
+
+                            BANK_RESULT result = BANK_OK;
+                            for(int bank = 0; bank < BANK_COUNT && result == BANK_OK; bank++)
+                            {
+                                uint16_t mv = read16(&payload[bank * 2]);
+                                if(mv)
+                                    result = banks_set_voltage(bank, mv);
+                            }
+                            sendBankResult(result, "VOLTAGE_SET\n", fromWiFi);
+                        }
+                        break;
+
+                    case 8: //Set bank directions: uint8 mask, bit N = 1 -> bank N outputs
+                        if(payloadLength != 1)
+                            sendResponse("ERR_PARAM\n", fromWiFi);
+                        else if(capturing)
+                            sendResponse("ERR_BUSY\n", fromWiFi);
+                        else
+                            sendBankResult(banks_set_direction(payload[0]), "DIRECTION_SET\n", fromWiFi);
+                        break;
+
+                    case 9: //Bank and generator status
+                        {
+                            char msg[96];
+                            sprintf(msg, "BANKS:%d:%d:%d:%d:%d:%d:%d\n", banks_get_direction(),
+                                banks_get_voltage(0), banks_get_voltage(1), banks_get_voltage(2),
+                                banks_expander_ok() ? 1 : 0, banks_dac_ok() ? 1 : 0, siggen_is_running() ? 1 : 0);
+                            sendResponse(msg, fromWiFi);
+                        }
+                        break;
+
+                    case 10: //Signal data chunk: uint16 sample offset, uint8 count, count x uint32 samples
+                        if(payloadLength < 3 || payload[2] == 0 || payload[2] > SIGNAL_CHUNK_SAMPLES || payloadLength != 3 + payload[2] * 4)
+                            sendResponse("ERR_PARAM\n", fromWiFi);
+                        else if(siggen_write(read16(payload), &payload[3], payload[2]) != SIGGEN_OK)
+                            sendResponse("ERR_PARAM\n", fromWiFi);
+                        else
+                            sendResponse("SIGNAL_DATA_OK\n", fromWiFi);
+                        break;
+
+                    case 11: //Start signal output: uint32 frequency, uint16 sample count, uint16 loops (0 = endless)
+                        {
+                            if(payloadLength != 8)
+                            {
+                                sendResponse("ERR_PARAM\n", fromWiFi);
+                                break;
+                            }
+
+                            SIGGEN_RESULT result = siggen_start(read32(payload), read16(&payload[4]), read16(&payload[6]));
+                            char msg[48];
+
+                            switch(result)
+                            {
+                                case SIGGEN_OK:
+                                    sprintf(msg, "SIGNAL_STARTED:%u\n", (unsigned int)siggen_actual_frequency());
+                                    sendResponse(msg, fromWiFi);
+                                    break;
+                                case SIGGEN_ERR_NO_OUTPUT: sendResponse("ERR_NO_OUTPUT\n", fromWiFi); break;
+                                case SIGGEN_ERR_PINS: sendResponse("ERR_UNSUPPORTED\n", fromWiFi); break;
+                                case SIGGEN_ERR_BUSY: sendResponse("ERR_BUSY\n", fromWiFi); break;
+                                default: sendResponse("ERR_PARAM\n", fromWiFi); break;
+                            }
+                        }
+                        break;
+
+                    case 12: //Stop signal output
+                        siggen_stop();
+                        sendResponse("SIGNAL_STOPPED\n", fromWiFi);
+                        break;
+
                     default:
 
                         sendResponse("ERR_UNKNOWN_MSG\n", fromWiFi); //Unknown message
@@ -413,7 +530,7 @@ void processData(uint8_t* data, uint length, bool fromWiFi)
     //In case of sending the scape char we would send { 0xF0, 0x00 }.
     //
     //Inside each frame we have a command byte and additional data. Based on the command a binary struct will be deserialized
-    //from the buffer. Right now the protocol has only two commands: ID request and capture request. ID request does not
+    //from the buffer. See Firmware/PROTOCOL.md for the full command list. Originally the protocol had only two commands: ID request and capture request. ID request does not
     //have any data, but the capture request has a CAPTURE_REQUEST struct as data.
 }
 
@@ -567,6 +684,9 @@ int main()
     //Enable systick using CPU clock
     systick_hw->csr = 0x05;
 
+    //Put the level shifters and DAC in their safe state as early as possible
+    banks_init();
+
     pico_unique_board_id_t id;
     pico_get_unique_board_id(&id);
 
@@ -595,7 +715,7 @@ int main()
     sleep_ms(1000);
 
     //Clear message buffer
-    memset(messageBuffer, 0, 128);
+    memset(messageBuffer, 0, sizeof(messageBuffer));
 
     //Configure led
     INIT_LED();

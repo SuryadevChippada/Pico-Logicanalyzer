@@ -103,6 +103,7 @@ namespace LogicAnalyzer
             mnuExit.Click += MnuExit_Click;
             mnuExport.Click += MnuExport_Click;
             mnuNetSettings.Click += MnuNetSettings_Click;
+            mnuSignalOutput.Click += MnuSignalOutput_Click;
             mnuDocs.Click += MnuDocs_Click;
             mnuAbout.Click += MnuAbout_Click;
             AddHandler(InputElement.KeyDownEvent, MainWindow_KeyDown, handledEventsToo: true);
@@ -919,6 +920,14 @@ namespace LogicAnalyzer
 
         }
 
+        private async void MnuSignalOutput_Click(object? sender, RoutedEventArgs e)
+        {
+            if (driver == null || driver.IsCapturing)
+                return;
+
+            await new SignalOutputDialog(driver).ShowDialog(this);
+        }
+
         private async void MnuNetSettings_Click(object? sender, RoutedEventArgs e)
         {
 
@@ -1090,6 +1099,7 @@ namespace LogicAnalyzer
                     btnCapture.IsEnabled = true;
                     btnRepeat.IsEnabled = true;
                     mnuSettings.IsEnabled = driver.DriverType == AnalyzerDriverType.Serial && (driver.DeviceVersion?.Contains("WIFI") ?? false);
+                    mnuDevice.IsEnabled = driver.SupportsBankControl;
                     tmrPower.Change(30000, Timeout.Infinite);
                     driver.CaptureCompleted += Driver_CaptureCompleted;
                 }
@@ -1108,6 +1118,7 @@ namespace LogicAnalyzer
                 btnCapture.IsEnabled = false;
                 btnRepeat.IsEnabled = false;
                 mnuSettings.IsEnabled = false;
+                mnuDevice.IsEnabled = false;
                 tmrPower.Change(Timeout.Infinite, Timeout.Infinite);
                 lblBootloader.IsVisible = true;
                 lblInfo.IsVisible = true;

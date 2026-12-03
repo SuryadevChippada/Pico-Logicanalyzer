@@ -87,6 +87,20 @@ namespace SharedDriver
         }
         #endregion
 
+        #region Bank configuration and signal output (protocol V6_1)
+        /// <summary>True if the device understands the bank and signal output commands</summary>
+        public virtual bool SupportsBankControl { get { return false; } }
+        /// <summary>Sets the logic voltage of the 3 banks in millivolts, 0 keeps the current value</summary>
+        public virtual DeviceCommandResult SetBankVoltages(ushort[] Millivolts) { return DeviceCommandResult.Unsupported; }
+        /// <summary>Sets which banks drive their channels (bit N = bank N outputs)</summary>
+        public virtual DeviceCommandResult SetBankDirections(byte OutputMask) { return DeviceCommandResult.Unsupported; }
+        public virtual BankStatus? GetBankStatus() { return null; }
+        /// <summary>Uploads a pattern, sample bit N drives channel N + 1</summary>
+        public virtual DeviceCommandResult UploadSignal(uint[] Samples) { return DeviceCommandResult.Unsupported; }
+        public virtual DeviceCommandResult StartSignal(uint Frequency, int SampleCount, ushort Loops, out uint ActualFrequency) { ActualFrequency = 0; return DeviceCommandResult.Unsupported; }
+        public virtual DeviceCommandResult StopSignal() { return DeviceCommandResult.Unsupported; }
+        #endregion
+
         #region IDisposable Implementation
         public virtual void Dispose()
         {
@@ -171,14 +185,8 @@ namespace SharedDriver
             public byte loopCount;
             public byte measure;
             public byte captureMode;
-            public byte useConstantVoltage;
-            public UInt32 constantVoltageBank1;
-            public UInt32 constantVoltageBank2;
-            public UInt32 constantVoltageBank3;
-
-            public string arbitraryVoltageBank1;
-            public string arbitraryVoltageBank2;
-            public string arbitraryVoltageBank3;
+            //Must match CAPTURE_REQUEST in the firmware byte by byte, bank voltages are sent with
+            //their own command (see SetBankVoltages) before the capture starts.
         }
 
         [StructLayout(LayoutKind.Sequential)]
@@ -218,6 +226,51 @@ namespace SharedDriver
         Network,
         Multi,
         Emulated
+    }
+    public enum DeviceCommandResult
+    {
+        Ok,
+        BadParams,
+        NoDevice,
+        Unsupported,
+        Busy,
+        NoOutputBank,
+        CommunicationError
+    }
+    public class BankStatus
+    {
+        public const int BankCount = 3;
+        public const int ChannelsPerBank = 8;
+        public const int MaxSignalSamples = 4096;
+        public const int MinMillivolts = 1200;
+        public const int MaxMillivolts = 3300;
+
+        public byte OutputMask { get; set; }
+        public ushort[] Millivolts { get; set; } = new ushort[BankCount];
+        public bool ExpanderPresent { get; set; }
+        public bool DacPresent { get; set; }
+        public bool SignalRunning { get; set; }
+
+        /// <summary>Parses the firmware reply "BANKS:dir:mv1:mv2:mv3:expander:dac:signal"</summary>
+        public static BankStatus? Parse(string? Line)
+        {
+            if (Line == null || !Line.StartsWith("BANKS:"))
+                return null;
+
+            var parts = Line.Substring(6).Split(':');
+            if (parts.Length != 7 || parts.Any(p => !int.TryParse(p, out _)))
+                return null;
+
+            var v = parts.Select(int.Parse).ToArray();
+            return new BankStatus
+            {
+                OutputMask = (byte)v[0],
+                Millivolts = new ushort[] { (ushort)v[1], (ushort)v[2], (ushort)v[3] },
+                ExpanderPresent = v[4] != 0,
+                DacPresent = v[5] != 0,
+                SignalRunning = v[6] != 0
+            };
+        }
     }
     public enum CaptureError
     {

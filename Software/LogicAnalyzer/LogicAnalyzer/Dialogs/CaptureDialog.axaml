@@ -178,7 +178,7 @@
 
             <TextBlock FontSize="14" FontWeight="Bold" Margin="15,10,0,5">Voltage configuration</TextBlock>
 
-              <RadioButton Name="rbConstantVoltage" GroupName="VoltageMode" IsChecked="True">Constant Voltage</RadioButton>
+              <RadioButton Name="rbConstantVoltage" GroupName="VoltageMode" IsChecked="True" ToolTip.Tip="Logic level per bank in mV (1200 - 3300), 0 keeps the current level. Applied before each capture.">Constant Voltage</RadioButton>
 
             <!-- Constant Voltage -->
 
@@ -208,7 +208,7 @@
 
             </StackPanel>
 
-            <RadioButton Name="rbArbitraryVoltage" GroupName="VoltageMode">Arbitrary Voltage</RadioButton>
+            <RadioButton Name="rbArbitraryVoltage" GroupName="VoltageMode" IsEnabled="False" ToolTip.Tip="Not supported by the firmware: the DAC sets one constant level per bank">Arbitrary Voltage</RadioButton>
 
             <!-- Arbitrary Voltage -->
 

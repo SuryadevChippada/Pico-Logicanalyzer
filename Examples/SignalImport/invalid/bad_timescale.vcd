@@ -1,0 +1,5 @@
+$timescale 3 parsecs $end
+$var wire 1 ! clk $end
+$enddefinitions $end
+#0
+0!

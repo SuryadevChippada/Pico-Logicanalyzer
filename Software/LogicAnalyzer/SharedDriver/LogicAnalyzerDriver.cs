@@ -289,6 +289,11 @@ namespace SharedDriver
 
                 var request = ComposeRequest(Session, requestedSamples, mode);
 
+                //Bank voltages travel in their own command, a board without the I2C breakout
+                //answers "unsupported" and the capture goes on anyway
+                if (Session.UseConstantVoltage && SupportsBankControl)
+                    SetBankVoltages(new ushort[] { (ushort)Session.ConstantVoltageBank1, (ushort)Session.ConstantVoltageBank2, (ushort)Session.ConstantVoltageBank3 });
+
                 OutputPacket pack = new OutputPacket();
                 pack.AddByte(1);
                 pack.AddStruct(request);
@@ -557,26 +562,6 @@ namespace SharedDriver
 
 
             }
-            request.useConstantVoltage = session.UseConstantVoltage ? (byte)1 : (byte)0;
-            if(request.useConstantVoltage == 1){
-                request.constantVoltageBank1 = session.ConstantVoltageBank1;
-                request.constantVoltageBank2 = session.ConstantVoltageBank2;
-                request.constantVoltageBank3 = session.ConstantVoltageBank3;
-                request.arbitraryVoltageBank1 = "\r";
-                request.arbitraryVoltageBank2 = "\r";
-                request.arbitraryVoltageBank3 = "\r";
-            }
-            else
-            {
-                request.constantVoltageBank1 = 0;
-                request.constantVoltageBank2 = 0;
-                request.constantVoltageBank3 = 0;
-                request.arbitraryVoltageBank1 = string.IsNullOrEmpty(session.ArbitraryVoltageBank1File) ? null : File.ReadAllText(session.ArbitraryVoltageBank1File);
-                request.arbitraryVoltageBank2 = string.IsNullOrEmpty(session.ArbitraryVoltageBank2File) ? null : File.ReadAllText(session.ArbitraryVoltageBank2File);
-                request.arbitraryVoltageBank3 = string.IsNullOrEmpty(session.ArbitraryVoltageBank3File) ? null : File.ReadAllText(session.ArbitraryVoltageBank3File);
-            }
-                       
-
             return request;
         }
 
@@ -684,6 +669,152 @@ namespace SharedDriver
             catch { }
 
             return true;
+        }
+
+        #endregion
+
+        #region Bank configuration and signal output
+
+        public override bool SupportsBankControl
+        {
+            get
+            {
+                var ver = VersionValidator.GetVersion(version);
+                return ver.Major > 6 || (ver.Major == 6 && ver.Minor >= 1);
+            }
+        }
+
+        static readonly Regex regSignalStarted = new Regex("^SIGNAL_STARTED:([0-9]+)$");
+
+        /// <summary>Sends one command frame and returns the single line reply (null on timeout / error)</summary>
+        private string? SendCommand(byte Command, byte[]? Payload = null)
+        {
+            if (capturing || baseStream == null || readResponse == null)
+                return null;
+
+            try
+            {
+                OutputPacket pack = new OutputPacket();
+                pack.AddByte(Command);
+                if (Payload != null)
+                    pack.AddBytes(Payload);
+
+                baseStream.Write(pack.Serialize());
+                baseStream.Flush();
+
+                baseStream.ReadTimeout = 5000;
+                var result = readResponse.ReadLine();
+                baseStream.ReadTimeout = Timeout.Infinite;
+                return result;
+            }
+            catch { return null; }
+        }
+
+        internal static DeviceCommandResult ParseResult(string? Reply, string OkReply)
+        {
+            if (Reply == null)
+                return DeviceCommandResult.CommunicationError;
+
+            if (Reply == OkReply || Reply.StartsWith(OkReply + ":"))
+                return DeviceCommandResult.Ok;
+
+            switch (Reply)
+            {
+                case "ERR_PARAM": return DeviceCommandResult.BadParams;
+                case "ERR_NO_DEVICE": return DeviceCommandResult.NoDevice;
+                case "ERR_BUSY": return DeviceCommandResult.Busy;
+                case "ERR_NO_OUTPUT": return DeviceCommandResult.NoOutputBank;
+                case "ERR_UNSUPPORTED":
+                case "ERR_UNKNOWN_MSG": return DeviceCommandResult.Unsupported;
+                default: return DeviceCommandResult.CommunicationError;
+            }
+        }
+
+        public override DeviceCommandResult SetBankVoltages(ushort[] Millivolts)
+        {
+            if (!SupportsBankControl)
+                return DeviceCommandResult.Unsupported;
+
+            if (Millivolts == null || Millivolts.Length != BankStatus.BankCount)
+                return DeviceCommandResult.BadParams;
+
+            var payload = Millivolts.SelectMany(mv => BitConverter.GetBytes(mv)).ToArray();
+            return ParseResult(SendCommand(7, payload), "VOLTAGE_SET");
+        }
+
+        public override DeviceCommandResult SetBankDirections(byte OutputMask)
+        {
+            if (!SupportsBankControl)
+                return DeviceCommandResult.Unsupported;
+
+            return ParseResult(SendCommand(8, new byte[] { OutputMask }), "DIRECTION_SET");
+        }
+
+        public override BankStatus? GetBankStatus()
+        {
+            if (!SupportsBankControl)
+                return null;
+
+            return BankStatus.Parse(SendCommand(9));
+        }
+
+        public override DeviceCommandResult UploadSignal(uint[] Samples)
+        {
+            if (!SupportsBankControl)
+                return DeviceCommandResult.Unsupported;
+
+            if (Samples == null || Samples.Length == 0 || Samples.Length > BankStatus.MaxSignalSamples)
+                return DeviceCommandResult.BadParams;
+
+            //The firmware receive buffer is small, send the pattern in chunks
+            const int chunkSize = 32;
+
+            for (int offset = 0; offset < Samples.Length; offset += chunkSize)
+            {
+                int count = Math.Min(chunkSize, Samples.Length - offset);
+                List<byte> payload = new List<byte>();
+                payload.AddRange(BitConverter.GetBytes((ushort)offset));
+                payload.Add((byte)count);
+                for (int buc = 0; buc < count; buc++)
+                    payload.AddRange(BitConverter.GetBytes(Samples[offset + buc]));
+
+                var res = ParseResult(SendCommand(10, payload.ToArray()), "SIGNAL_DATA_OK");
+                if (res != DeviceCommandResult.Ok)
+                    return res;
+            }
+
+            return DeviceCommandResult.Ok;
+        }
+
+        public override DeviceCommandResult StartSignal(uint Frequency, int SampleCount, ushort Loops, out uint ActualFrequency)
+        {
+            ActualFrequency = 0;
+
+            if (!SupportsBankControl)
+                return DeviceCommandResult.Unsupported;
+
+            if (SampleCount <= 0 || SampleCount > BankStatus.MaxSignalSamples || Frequency == 0)
+                return DeviceCommandResult.BadParams;
+
+            List<byte> payload = new List<byte>();
+            payload.AddRange(BitConverter.GetBytes(Frequency));
+            payload.AddRange(BitConverter.GetBytes((ushort)SampleCount));
+            payload.AddRange(BitConverter.GetBytes(Loops));
+
+            var reply = SendCommand(11, payload.ToArray());
+            var match = regSignalStarted.Match(reply ?? "");
+            if (match.Success)
+                ActualFrequency = uint.Parse(match.Groups[1].Value);
+
+            return ParseResult(reply, "SIGNAL_STARTED");
+        }
+
+        public override DeviceCommandResult StopSignal()
+        {
+            if (!SupportsBankControl)
+                return DeviceCommandResult.Unsupported;
+
+            return ParseResult(SendCommand(12), "SIGNAL_STOPPED");
         }
 
         #endregion
