@@ -113,3 +113,12 @@ dotnet run --project Software/LogicAnalyzer/DeviceSimulator -- --selftest Exampl
 
 The jobs use the public `ubuntu:24.04` and `mcr.microsoft.com/dotnet/sdk:8.0` images on a Linux Docker runner.
 The macOS bundles are cross-published from Linux and are not signed.
+
+## GitHub releases
+
+`.github/workflows/release.yml` builds the firmware and all packages, runs the self-test and publishes a GitHub release when a `v*` tag is pushed.
+The release description is taken from `docs/release-notes/<tag>.md`; without that file the release step stops with an error.
+
+1. Copy the previous file in `docs/release-notes/`, rename it to the new tag (for example `v6.1.4.md`), update "What's new" and the version in the file names.
+2. Commit and push it.
+3. Tag and push: `git tag v6.1.4 && git push github v6.1.4`

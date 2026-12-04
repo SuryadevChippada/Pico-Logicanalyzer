@@ -84,6 +84,9 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: docs/release-notes
       - uses: actions/download-artifact@v4
         with:
           path: dist
@@ -92,11 +95,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --notes "Firmware V6_1 (IES board and Pico 2) and desktop app.
-
-          - Windows: unzip the portable zip and run LogicAnalyzer.exe
-          - Linux: chmod +x the AppImage and run it
-          - macOS: extract the .app.tar.gz (arm64 = Apple Silicon, x64 = Intel), first start via right-click > Open
-          - Firmware: hold BOOTSEL, plug in USB, copy the .uf2 for your board
-
-          See docs/BUILD.md and docs/TEST_REPORT.md."
+          NOTES="docs/release-notes/$GITHUB_REF_NAME.md"
+          [ -f "$NOTES" ] || { echo "::error::Missing $NOTES, write the release description there before tagging"; exit 1; }
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --notes-file "$NOTES"
