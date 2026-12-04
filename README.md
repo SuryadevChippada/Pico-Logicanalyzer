@@ -1,13 +1,33 @@
 # Pico Logic Analyzer (IES edition)
 
 A cheap 24-channel logic analyzer that can also **send** signals.
-Plug the board into your computer, open the app, and you can:
-
-- **Look at digital signals** (I²C, SPI, UART, anything 0/1) on up to 24 pins at once.
-- **Choose the voltage** your circuit uses (1.2 V to 3.3 V), separately for each group of 8 pins.
-- **Send signals** into your circuit: simple test patterns, or a recorded signal file (`.vcd`).
+Plug the board into your computer, open the app, and you can watch and create digital signals (I²C, SPI, UART, anything that is 0 or 1).
 
 It runs on **Windows, macOS and Linux**. You do not need to install anything else.
+
+**Contents:** [What it can do](#what-it-can-do) · [What you need](#what-you-need) · [Step 1: Download](#step-1-download-the-app) · [Step 2: Firmware](#step-2-put-the-firmware-on-the-board) · [Step 3: Connect](#step-3-connect) · [Step 4: Capture](#step-4-look-at-a-signal-capture) · [Step 5: Send](#step-5-send-a-signal-signal-output) · [The main window](#the-main-window) · [Try it without a board](#try-it-without-a-board) · [Problems?](#problems)
+
+---
+
+## What it can do
+
+| Feature | What it means for you |
+|---|---|
+| **24 channels** | Watch up to 24 wires at the same time. |
+| **Voltage per bank** | Set the logic level (1.2 V to 3.3 V) for each group of 8 channels, so it fits 1.8 V, 2.5 V and 3.3 V circuits. |
+| **Direction per bank** | Each group of 8 channels can **capture** (listen) or **drive** (send). You can listen on one group while sending on another. |
+| **Signal output** | Send test patterns (all 0, all 1, alternating) or a recorded signal file (`.vcd`) into your circuit, once, several times or forever. |
+| **VCD import** | Load `.vcd` files from simulators or other analyzers. Single wires and buses (for example an 8-bit data bus) both work, a bus is split into one signal per wire. |
+| **Triggers** | Start recording exactly when something happens: a rising or falling edge on one channel, or a pattern on several channels. |
+| **Burst mode** | Record several captures in a row with one click, and see the time between them. |
+| **Protocol decoders** | Turn raw 0/1 into readable data: I²C, SPI, UART and 100+ more (needs Python, see [Problems](#cannot-load-sigrok-decoders)). |
+| **Measurements** | Select a part of the signal and get frequency, period, pulse widths and timing. |
+| **Regions** | Mark and name parts of a capture, for example "start of message". |
+| **Edit samples** | Cut, copy, paste, insert, delete and shift samples, for example to build a test signal. |
+| **Save and export** | Save captures (`.lac`) to open them later, or export them as `.csv` for Excel, Python, etc. |
+| **Several boards** | Connect several boards together as one analyzer with more channels (*Multidevice*). |
+| **Simulator** | Try everything on your computer without a board. |
+| **Safe start** | When the board powers up, all channels listen (nothing is driven) at 3.3 V. |
 
 ---
 
@@ -16,23 +36,26 @@ It runs on **Windows, macOS and Linux**. You do not need to install anything els
 - The **IES logic analyzer board** (rev 10). A plain **Raspberry Pi Pico 2** also works for capturing, but has no voltage control.
 - A **USB cable** (data cable, not charge-only).
 - A computer with Windows 10+, macOS 10.15+ or a 64-bit Linux.
+- No board? You can still try the app, see [Try it without a board](#try-it-without-a-board).
 
 ---
 
 ## Step 1: Download the app
 
-Go to the **[Releases page](https://github.com/SuryadevChippada/Pico-Logicanalyzer/releases/latest)** and download the file for your computer:
+Go to the **[Releases page](https://github.com/SuryadevChippada/Pico-Logicanalyzer/releases/latest)**, scroll down to **Assets** and download the file for your computer:
 
-| Your computer | Download this | Then |
+| Your computer | Download this | How to open it |
 |---|---|---|
-| **Windows** | `LogicAnalyzer-…-win-x64-portable.zip` | Right-click → *Extract All*. Open the folder and double-click **LogicAnalyzer.exe**. |
-| **Mac with Apple chip** (M1, M2, M3, M4…) | `LogicAnalyzer-…-osx-arm64.app.tar.gz` | Double-click it to unpack, then drag **LogicAnalyzer.app** into *Applications*. |
+| **Windows** | `LogicAnalyzer-…-win-x64-portable.zip` | Right-click the zip → *Extract All* → *Extract*. Open the new folder and double-click **LogicAnalyzer.exe**. |
+| **Mac with Apple chip** (M1, M2, M3, M4…) | `LogicAnalyzer-…-osx-arm64.app.tar.gz` | Double-click it in *Downloads* to unpack. Drag **LogicAnalyzer.app** into *Applications*. The first time: right-click it → **Open** → **Open**. |
 | **Mac with Intel chip** | `LogicAnalyzer-…-osx-x64.app.tar.gz` | Same as above. |
 | **Linux** | `LogicAnalyzer-…-x86_64.AppImage` | Right-click → *Properties* → *Permissions* → tick *Allow executing as program*. Double-click it. |
 
-Not sure which Mac you have? Apple menu (top left) → *About This Mac*. If it says "Apple M…", take **arm64**, if it says "Intel", take **x64**.
+Not sure which Mac you have? Click the Apple menu (top left) → *About This Mac*. If it says "Apple M…", take **arm64**. If it says "Intel", take **x64**.
 
-> **The first time you open it** your computer may warn you, because the app is not signed by a big company. That is expected, see [It won't open](#it-wont-open) below.
+> **The first time you open it** your computer may warn you, because the app is not signed by a big company. That is expected, see [It won't open](#it-wont-open).
+
+When the app opens you see a mostly empty window with a drop-down and buttons at the top. That is correct, it is waiting for a board.
 
 ---
 
@@ -62,20 +85,26 @@ The firmware is the small program that runs on the board. You only do this once 
    - Don't see it? Click **Refresh**.
 4. Click **Open device**.
 
-Next to *Current device* you should now see `LOGIC_ANALYZER_IES_V6_1`.
+Next to *Current device* you should now see `LOGIC_ANALYZER_IES_V6_1`. The **Capture** button is now active.
 
 ---
 
 ## Step 4: Look at a signal (capture)
 
 1. Connect your circuit to the pins (see [Which pin is which](#which-pin-is-which)), and connect **GND of your circuit to GND of the board**.
-2. Click **Capture**.
-3. Tick the channels you want to see (or the tick box at the start of a row to select 8 at once).
-4. Set the **Frequency** (how fast to sample). Rule of thumb: at least 10× faster than your signal. For I²C at 100 kHz, use 1–10 MHz.
-5. Under *Voltage configuration* type the voltage of your circuit in mV, for example `3300` for 3.3 V or `1800` for 1.8 V. `0` means "leave it as it is".
-6. Click **Accept**. The signals appear on screen.
+2. Click **Capture**. The *Capture settings* window opens.
+3. **Channels:** tick the channels you want to see (the tick box at the start of a row selects 8 at once). You can type a name next to each channel, for example `SDA`.
+4. **Frequency:** how fast to sample. Rule of thumb: at least 10 times faster than your signal. For I²C at 100 kHz, use 1–10 MHz.
+5. **Presamples / Postsamples:** how much to record before and after the trigger. The defaults are fine to start.
+6. **Trigger:** when recording starts.
+   - *Edge trigger*: when the chosen channel goes from 0 to 1. Tick *Negative edge* for 1 to 0.
+   - *Pattern trigger*: when several channels show a pattern, for example `101`.
+7. **Voltage configuration:** type the voltage of your circuit in mV, for example `3300` for 3.3 V or `1800` for 1.8 V. `0` means "leave it as it is".
+8. Click **Accept**. The app waits for the trigger, then the signals appear on screen.
 
-To decode a protocol (I²C, SPI, UART…), pick it in the list on the right.
+Nothing appears? Your trigger never happened. Click **Abort**, check the wiring and trigger channel, and try again.
+
+To repeat the same capture with the same settings, click **Repeat last capture**.
 
 ---
 
@@ -96,6 +125,8 @@ To decode a protocol (I²C, SPI, UART…), pick it in the list on the right.
 
 Only groups set to *Drive* send anything. You can capture on the other groups at the same time.
 
+**Quick self-test:** set bank 1 to *Drive*, leave bank 2 on *Capture*, connect channels 1–8 to channels 9–16 with wires, start *Alternating bits* forever, then capture channels 9–16. You should see the pattern you are sending.
+
 **Where do I get a `.vcd` file?** Most simulators (Verilog, VHDL, Wokwi…) and logic analyzer programs (PulseView, GTKWave…) can save one. Ready-made examples are in [`Examples/SignalImport`](Examples/SignalImport):
 
 | File | What it does |
@@ -105,6 +136,27 @@ Only groups set to *Drive* send anything. You can capture on the other groups at
 | `i2c_address_0x43.vcd` | a real I²C message (SDA + SCL) |
 | `vector_bus.vcd` | a clock plus a 4-bit counter (a bus is split into one signal per bit) |
 | `invalid/…` | broken files, to see the error messages |
+
+---
+
+## The main window
+
+After a capture:
+
+| What you want | How |
+|---|---|
+| Zoom in / out | Hold **Shift** and turn the mouse wheel, or move the slider at the bottom. |
+| Move left / right | Hold **Ctrl** and turn the mouse wheel, or drag the scroll bar at the bottom. |
+| Overview | Move the mouse over the scroll bar at the bottom: a preview of the whole capture pops up. |
+| Place a marker | Left-click on the sample ruler above the signals. |
+| Select a range | Left-click and drag on the ruler, or click once and **Shift**-click a second point. |
+| Measure | Select a range, right-click → **Measure**. You get frequency, period and pulse widths. |
+| Name a part of the signal | Select a range, right-click → **Create region**. |
+| Edit samples | Right-click on the ruler → *Insert*, *Cut*, *Copy*, *Paste*, *Delete* or *Shift*. |
+| Decode a protocol | In the decoder list on the right, add a decoder (for example *I²C*), pick its channels in *Decoder options*. The decoded data appears under the signals. |
+| Save / open a capture | **File → Save…** / **File → Open…** (`.lac` file). |
+| Export for Excel or Python | **File → Export…** (`.csv` file). |
+| Start over | **File → New…** |
 
 ---
 
@@ -122,16 +174,18 @@ All 8 channels of a bank share one voltage and one direction.
 
 ## Try it without a board
 
-There is a **simulator** that pretends to be a board, so you can play with the app on any computer.
+There is a **simulator** that pretends to be a board, so you can play with every feature on any computer.
 It needs the free [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
-1. Download or clone this repository, open a terminal in its folder and run:
+1. Download this repository (green **Code** button → *Download ZIP*, then unzip), open a terminal in its folder and run:
 
    ```bash
    dotnet run --project Software/LogicAnalyzer/DeviceSimulator
    ```
 
-2. In the app pick **Network** in the drop-down, click **Open device**, enter address `127.0.0.1`, port `4045`, click **Accept**.
+   Leave this terminal open, it is the "board".
+2. Open the app. In the drop-down pick **Network**, click **Open device**, enter address `127.0.0.1`, port `4045`, click **Accept**.
+3. Now follow Step 4 and Step 5 as if a real board were connected. The simulator sends test signals on every channel.
 
 Add `-- --no-i2c` to the command to pretend the voltage chips are missing.
 
@@ -165,6 +219,10 @@ If Python is installed but the message stays (for example you only have Python 3
 ### Error when I start a capture
 
 - You tried to capture on a group that is set to **Drive (output)**. Set it back to *Capture (input)* in **Device → Banks and signal output…**, or pick channels from another group.
+
+### The capture never finishes
+
+- The trigger did not happen. Click **Abort**, check that the trigger channel is wired and the signal really changes, or use a different trigger channel.
 
 ### Voltage or output does not work, status says "I/O expander missing" / "DAC missing"
 
