@@ -27,6 +27,8 @@ The new IES board (rev 10) was not available, so all tests run against the simul
 
 Build checks (passed):
 - Firmware builds without errors for `BOARD_PICO_2` (88 KB UF2) and `BOARD_IES` (95 KB UF2).
+- Regression builds for older hardware also pass: `BOARD_PICO` and `BOARD_ZERO` (RP2040, 95 KB UF2 each).
+- `BOARD_PICO_W` and `BOARD_PICO_W_WIFI` do not build, but the unchanged original code fails in the same way (see limitation 11).
 - The CI firmware recipe was reproduced locally with a clean home directory.
 - The solution builds with 0 errors.
 - Packages: `osx-arm64` is 51 MB (app starts), `win-x64` is 49 MB; both are under the 200 MB limit.
@@ -72,6 +74,7 @@ Build checks (passed):
 |---|---|---|
 | HW-01 | Board starts without the I²C breakout fitted | USB enumerates, capture works, status reports expander = 0, dac = 0 |
 | HW-02 | Power-up level | Measure VREF of each bank after reset; expect 3.30 V |
+| HW-08 | DIR before firmware start | Measure the three DIR lines while the RP2350 is held in reset or in BOOTSEL mode. The FXL6408 pins are high-Z until the firmware configures them, so DIR must not float into the output direction |
 | HW-03 | Voltage accuracy | Set 1200 / 1800 / 2500 / 3300 mV per bank, measure VREF, then adjust `BANK_LDO_TOP_MV` / `BANK_DAC_FS_MV` |
 | HW-04 | Direction polarity | Bank set to capture: an external signal is captured. Bank set to output: the pin follows the pattern. If inverted, flip `BANK_DIR_CAPTURE_LEVEL` |
 | HW-05 | Output frequency | 1 kHz, 1 MHz and 25 MHz square waves, measured with a scope |
@@ -90,3 +93,6 @@ Build checks (passed):
 8. **Pattern length.** The signal buffer holds 4096 samples, limited by RAM next to the capture buffer.
 9. **Fixed voltage only.** "Arbitrary voltage per channel" in the capture dialog is disabled; the hardware only supports one level per bank.
 10. **Unsigned packages.** CI packages are not code-signed. macOS needs right-click → Open the first time, and Windows SmartScreen may warn.
+11. **Pico W builds.** The original code does not build for `BOARD_PICO_W` / `BOARD_PICO_W_WIFI`: turbo mode is enabled by default, and with it disabled `LogicAnalyzer_W2812.c` uses the undefined `LED_IO`. This is unchanged from the original repository and outside this project's scope.
+12. **Python version for protocol decoders.** The embedded Python bridge (pythonnet 3.0.5) supports Python up to 3.13. With only Python 3.14 installed, set the path to a 3.13 library in `python.cfg` next to the application.
+13. **DIR before firmware start.** Until the firmware configures the FXL6408, its outputs are high-Z, so the TXV0108 DIR lines depend on the board's resistors (HW-08).
