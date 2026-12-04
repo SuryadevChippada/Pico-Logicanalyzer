@@ -89,8 +89,13 @@ namespace SigrokDecoderBridge
                     using var stream = Assembly
                         .GetExecutingAssembly()
                         .GetManifestResourceStream($"LogicAnalyzer.SigrokDecoderBridge.sigrokdecode.py")!;
-                    using var output = File.Create(Path.Combine(DecoderPath, "sigrokdecode.py"));
-                    stream.CopyTo(output);
+                    using var script = new MemoryStream();
+                    stream.CopyTo(script);
+
+                    //Only write when missing or different, the decoders folder can be read-only (Linux AppImage)
+                    string scriptPath = Path.Combine(DecoderPath, "sigrokdecode.py");
+                    if (!File.Exists(scriptPath) || !File.ReadAllBytes(scriptPath).AsSpan().SequenceEqual(script.ToArray()))
+                        File.WriteAllBytes(scriptPath, script.ToArray());
 
 
                     Runtime.PythonDLL = pythonPath;
