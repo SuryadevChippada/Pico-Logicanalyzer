@@ -599,8 +599,9 @@ namespace LogicAnalyzer.Dialogs
                 settings.ArbitraryVoltageBank2File = arbitraryVoltageBank2File;
                 settings.ArbitraryVoltageBank3File = arbitraryVoltageBank3File;
             }
-            
-            File.WriteAllText(settingsFile, JsonConvert.SerializeObject(settings));
+
+            //MainWindow persists the settings to the app data folder once the capture starts,
+            //the working directory is read-only for a macOS app started from Finder
             SelectedSettings = settings;
             this.Close(true);
         }

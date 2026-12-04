@@ -47,7 +47,8 @@ namespace SigrokDecoderBridge
                     if (File.Exists(cfgFile))
                     {
                         Log("Reading python path from config file...");
-                        pythonPath = File.ReadAllText(cfgFile);
+                        //Editors and echo add a line break, it is not part of the path
+                        pythonPath = File.ReadAllText(cfgFile).Trim();
                         Log($"Stablished path: {pythonPath}");
                     }
                     else
