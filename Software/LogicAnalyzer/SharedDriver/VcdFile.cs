@@ -4,7 +4,8 @@ namespace SharedDriver
 {
     /// <summary>
     /// Minimal Value Change Dump (IEEE 1364) reader for signal output.
-    /// Supports 1 bit variables, x/z values are read as 0. Vectors and real values are rejected.
+    /// Scalar and vector variables of any declared type; a vector of N bits becomes N signals
+    /// named name[0]..name[N-1] (bit 0 first). x/z values are read as 0. Real variables are rejected.
     /// </summary>
     public class VcdFile
     {
@@ -21,7 +22,8 @@ namespace SharedDriver
         public static VcdFile Parse(TextReader Reader)
         {
             var vcd = new VcdFile();
-            var byId = new Dictionary<string, VcdSignal>();
+            //Per id the signal of each bit, index 0 = bit 0
+            var byId = new Dictionary<string, VcdSignal[]>();
             var tokens = Tokenize(Reader).GetEnumerator();
             bool definitions = true;
             bool timeSeen = false;
@@ -59,15 +61,21 @@ namespace SharedDriver
                                 var parts = UntilEnd("$var");
                                 if (parts.Count < 4)
                                     throw new VcdException("Malformed $var declaration");
-                                if (parts[1] != "1")
-                                    throw new VcdException($"Variable '{parts[3]}' is {parts[1]} bits wide, only 1 bit signals are supported");
+                                if (parts[0] == "real" || parts[0] == "realtime")
+                                    throw new VcdException($"Variable '{parts[3]}' is a real number, only digital signals can be output");
+                                if (!int.TryParse(parts[1], NumberStyles.None, CultureInfo.InvariantCulture, out int width) || width < 1 || width > 64)
+                                    throw new VcdException($"Variable '{parts[3]}' has an invalid width '{parts[1]}'");
 
                                 //The same id can be declared in several scopes, it is one signal
                                 if (!byId.ContainsKey(parts[2]))
                                 {
-                                    var sig = new VcdSignal(parts[3], parts[2]);
-                                    byId[parts[2]] = sig;
-                                    vcd.Signals.Add(sig);
+                                    var declared = new VcdSignal[width];
+                                    for (int b = 0; b < width; b++)
+                                    {
+                                        declared[b] = new VcdSignal(width == 1 ? parts[3] : $"{parts[3]}[{b}]", parts[2]);
+                                        vcd.Signals.Add(declared[b]);
+                                    }
+                                    byId[parts[2]] = declared;
                                 }
                             }
                             break;
@@ -106,17 +114,36 @@ namespace SharedDriver
                     continue;
 
                 char c = char.ToLowerInvariant(tok[0]);
-                if (c == 'b' || c == 'r')
-                    throw new VcdException("Vector and real values are not supported");
+                if (c == 'r')
+                    throw new VcdException($"Real value '{tok}' cannot be output");
+
+                if (c == 'b')
+                {
+                    //Vector: "b<bits> <id>", shorter values are extended with 0 (x/z read as 0 anyway)
+                    var value = tok.Substring(1).ToLowerInvariant();
+                    var vid = Next("vector value change");
+                    if (value.Length == 0 || value.Any(v => "01xz".IndexOf(v) < 0))
+                        throw new VcdException($"Invalid vector value '{tok}'");
+                    if (!byId.TryGetValue(vid, out var vbits))
+                        throw new VcdException($"Value change for undeclared id '{vid}'");
+                    if (value.Length > vbits.Length)
+                        throw new VcdException($"Value '{tok}' is wider than its {vbits.Length} bit variable");
+
+                    for (int b = 0; b < vbits.Length; b++)
+                        vbits[b].AddChange(time, b < value.Length && value[value.Length - 1 - b] == '1');
+                    continue;
+                }
 
                 if ("01xz".IndexOf(c) < 0 || tok.Length < 2)
                     throw new VcdException($"Invalid value change '{tok}'");
 
                 var id = tok.Substring(1);
-                if (!byId.TryGetValue(id, out var signal))
+                if (!byId.TryGetValue(id, out var bits))
                     throw new VcdException($"Value change for undeclared id '{id}'");
 
-                signal.AddChange(time, c == '1');
+                //A scalar value on a vector is bit 0, the other bits are left-extended with 0
+                for (int b = 0; b < bits.Length; b++)
+                    bits[b].AddChange(time, b == 0 && c == '1');
             }
 
             if (definitions)

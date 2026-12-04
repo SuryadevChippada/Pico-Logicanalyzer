@@ -1,0 +1,7 @@
+$timescale 1ns $end
+$scope module top $end
+$var wire 2 ! pair [1:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+b101 !

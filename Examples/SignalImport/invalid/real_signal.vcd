@@ -1,7 +1,7 @@
 $timescale 1ns $end
 $scope module top $end
-$var wire 8 ! bus [7:0] $end
+$var real 64 ! voltage $end
 $upscope $end
 $enddefinitions $end
 #0
-b10101010 !
+r1.8 !

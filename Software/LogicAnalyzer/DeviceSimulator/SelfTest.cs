@@ -129,6 +129,13 @@ namespace DeviceSimulator
 
             Check("TC-33", "VCD too long for the buffer rejected", Throws(() => i2c.ToSamples(new[] { 0, 1 }, 1e9, 4096)));
 
+            //clk toggles every 1 us, the 4 bit counter increments on each rising edge
+            var bus = VcdFile.Load(Path.Combine(dir, "vector_bus.vcd"));
+            var busSamples = bus.ToSamples(new[] { 0, 1, 2, 3, 4 }, bus.GetNaturalFrequency(), 4096);
+            Check("TC-35", "VCD vector bus split into bits (clk + count[0..3])",
+                bus.Signals.Select(s => s.Name).SequenceEqual(new[] { "clk", "count[0]", "count[1]", "count[2]", "count[3]" }) &&
+                busSamples.Length == 34 && Enumerable.Range(0, 33).All(s => busSamples[s] == (uint)((s % 2) | ((((s + 1) / 2) % 16) << 1))));
+
             foreach (var file in Directory.GetFiles(Path.Combine(dir, "invalid"), "*.vcd").OrderBy(f => f))
                 Check("TC-34", $"VCD invalid file rejected: {Path.GetFileName(file)}", Throws(() => VcdFile.Load(file)));
         }

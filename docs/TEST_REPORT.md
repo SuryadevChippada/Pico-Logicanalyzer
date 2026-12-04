@@ -22,8 +22,8 @@ The new IES board (rev 10) was not available, so all tests run against the simul
 | Signal output | TC-08, TC-09, TC-11, TC-12, TC-15 … TC-19 | 9 | 0 |
 | Capture and output interaction | TC-13, TC-14, TC-21 | 3 | 0 |
 | Missing I²C devices | TC-22 … TC-25 | 4 | 0 |
-| VCD import | TC-30 … TC-34 (TC-34 once per invalid file) | 9 | 0 |
-| **Total** | | **34** | **0** |
+| VCD import | TC-30 … TC-35 (TC-34 once per invalid file) | 11 | 0 |
+| **Total** | | **36** | **0** |
 
 Build checks (passed):
 - Firmware builds without errors for `BOARD_PICO_2` (88 KB UF2) and `BOARD_IES` (95 KB UF2).
@@ -66,7 +66,8 @@ Build checks (passed):
 | TC-31 | `all_zero.vcd`, `all_one.vcd` | All samples 0x00 / 0xFF | Pass |
 | TC-32 | `i2c_address_0x43.vcd`, SCL mapped to channel 17, SDA unused | Only bit 16 set | Pass |
 | TC-33 | VCD resampled beyond 4096 samples | Rejected with a message | Pass |
-| TC-34 | `invalid/*.vcd` (5 files) | Each rejected with a message | Pass |
+| TC-34 | `invalid/*.vcd` (6 files: bad timescale, missing `$enddefinitions`, real value, time going backwards, undeclared id, value wider than its variable) | Each rejected with a message | Pass |
+| TC-35 | `vector_bus.vcd`: clock plus a 4 bit counter (`reg [3:0]`) | Bus split into `count[0]`…`count[3]`, every sample matches the counter | Pass |
 
 ## Hardware tests (pending, run on the IES board rev 10)
 

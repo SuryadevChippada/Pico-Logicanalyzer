@@ -1,0 +1,94 @@
+$date generated example $end
+$version pico-logicanalyzer examples $end
+$timescale 1us $end
+$scope module top $end
+$var wire 1 ! clk $end
+$var reg 4 " count [3:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+b0 "
+$end
+#1
+1!
+b1 "
+#2
+0!
+#3
+1!
+b10 "
+#4
+0!
+#5
+1!
+b11 "
+#6
+0!
+#7
+1!
+b100 "
+#8
+0!
+#9
+1!
+b101 "
+#10
+0!
+#11
+1!
+b110 "
+#12
+0!
+#13
+1!
+b111 "
+#14
+0!
+#15
+1!
+b1000 "
+#16
+0!
+#17
+1!
+b1001 "
+#18
+0!
+#19
+1!
+b1010 "
+#20
+0!
+#21
+1!
+b1011 "
+#22
+0!
+#23
+1!
+b1100 "
+#24
+0!
+#25
+1!
+b1101 "
+#26
+0!
+#27
+1!
+b1110 "
+#28
+0!
+#29
+1!
+b1111 "
+#30
+0!
+#31
+1!
+b0 "
+#32
+0!
+#33
