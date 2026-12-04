@@ -42,20 +42,59 @@ It runs on **Windows, macOS and Linux**. You do not need to install anything els
 
 ## Step 1: Download the app
 
-Go to the **[Releases page](https://github.com/SuryadevChippada/Pico-Logicanalyzer/releases/latest)**, scroll down to **Assets** and download the file for your computer:
+Go to the **[Releases page](https://github.com/SuryadevChippada/Pico-Logicanalyzer/releases/latest)** and scroll down to **Assets**. You will see these files. You only need **one app file** (for your computer) and **one firmware file** (for your board):
 
-| Your computer | Download this | How to open it |
+| File on the Releases page | What it is | Who needs it |
 |---|---|---|
-| **Windows** | `LogicAnalyzer-…-win-x64-portable.zip` | Right-click the zip → *Extract All* → *Extract*. Open the new folder and double-click **LogicAnalyzer.exe**. |
-| **Mac with Apple chip** (M1, M2, M3, M4…) | `LogicAnalyzer-…-osx-arm64.app.tar.gz` | Double-click it in *Downloads* to unpack. Drag **LogicAnalyzer.app** into *Applications*. The first time: right-click it → **Open** → **Open**. |
-| **Mac with Intel chip** | `LogicAnalyzer-…-osx-x64.app.tar.gz` | Same as above. |
-| **Linux** | `LogicAnalyzer-…-x86_64.AppImage` | Right-click → *Properties* → *Permissions* → tick *Allow executing as program*. Double-click it. |
+| `LogicAnalyzer-6.1.2-win-x64-portable.zip` | The app for **Windows** | Windows users |
+| `LogicAnalyzer-6.1.2-osx-arm64.app.tar.gz` | The app for **Mac with Apple chip** (M1, M2, M3, M4…) | Most Macs from 2021 on |
+| `LogicAnalyzer-6.1.2-osx-x64.app.tar.gz` | The app for **Mac with Intel chip** | Older Macs |
+| `LogicAnalyzer-6.1.2-x86_64.AppImage` | The app for **Linux** | Linux users |
+| `LogicAnalyzer-BOARD_IES-V6_1.uf2` | Firmware for the **IES board** | Used in [Step 2](#step-2-put-the-firmware-on-the-board) |
+| `LogicAnalyzer-BOARD_PICO_2-V6_1.uf2` | Firmware for a **plain Raspberry Pi Pico 2** | Used in [Step 2](#step-2-put-the-firmware-on-the-board) |
+| `Source code (zip)`, `Source code (tar.gz)` | The program code | Only developers, ignore it |
 
-Not sure which Mac you have? Click the Apple menu (top left) → *About This Mac*. If it says "Apple M…", take **arm64**. If it says "Intel", take **x64**.
+The version number (`6.1.2`) may be higher, that is fine.
 
-> **The first time you open it** your computer may warn you, because the app is not signed by a big company. That is expected, see [It won't open](#it-wont-open).
+Not sure which Mac you have? Click the Apple menu (top left) → *About This Mac*. If it says "Apple M…", take **osx-arm64**. If it says "Intel", take **osx-x64**.
 
-When the app opens you see a mostly empty window with a drop-down and buttons at the top. That is correct, it is waiting for a board.
+### Windows
+
+1. Download `LogicAnalyzer-…-win-x64-portable.zip`. It lands in your *Downloads* folder.
+2. Right-click the zip → **Extract All…** → **Extract**. A new folder `LogicAnalyzer-…-win-x64-portable` opens.
+3. Inside it you see:
+   - `LogicAnalyzer.exe` → **this is the app. Double-click it to start.**
+   - `decoders` folder → the protocol decoders. Leave it next to `LogicAnalyzer.exe`, do not open or move it.
+4. Windows may show "Windows protected your PC". Click **More info** → **Run anyway**. This only happens the first time.
+5. Optional: right-click `LogicAnalyzer.exe` → *Show more options* → **Send to → Desktop (create shortcut)** to get an icon on your desktop. Move the whole folder, never only the `.exe`.
+
+Nothing to install, nothing to uninstall: to remove it, delete the folder.
+
+### Mac
+
+1. Download the `.app.tar.gz` for your Mac. It lands in your *Downloads* folder.
+2. Double-click it. Next to it appears **LogicAnalyzer.app** → **this is the app.**
+3. Drag **LogicAnalyzer.app** into your **Applications** folder.
+4. Open *Applications*, **right-click** LogicAnalyzer → **Open** → **Open**. (A normal double-click is blocked the first time, because the app is not from the App Store.)
+   If there is no *Open* button: open *System Settings → Privacy & Security*, scroll down, click **Open Anyway**.
+5. From now on, start it like any other app (Launchpad, Spotlight, or double-click in *Applications*).
+
+To remove it, drag LogicAnalyzer from *Applications* to the Trash.
+
+### Linux
+
+1. Download `LogicAnalyzer-…-x86_64.AppImage`. **This one file is the app**, there is nothing to unpack or install.
+2. Allow it to run: right-click → **Properties** → **Permissions** → tick **Allow executing file as program**.
+   Or in a terminal: `chmod +x ~/Downloads/LogicAnalyzer-*.AppImage`
+3. Double-click it. Or in a terminal: `~/Downloads/LogicAnalyzer-*.AppImage`
+4. So the app may use the USB port, run this once and then log out and back in: `sudo usermod -aG dialout $USER`
+
+To remove it, delete the file.
+
+### What you should see
+
+A window titled *LogicAnalyzer* with a drop-down, **Refresh** and **Open device** at the top left, and a big empty dark area. That is correct, it is waiting for a board.
+If a message "Cannot load Sigrok decoders" pops up, click **OK**. Everything works except the protocol decoders, see [how to fix it](#cannot-load-sigrok-decoders).
 
 ---
 
@@ -211,7 +250,11 @@ Add `-- --no-i2c` to the command to pretend the voltage chips are missing.
 ### "Cannot load Sigrok decoders"
 
 The protocol decoders (I²C, SPI…) need **Python 3.13 or older** installed ([python.org](https://www.python.org/downloads/)). Everything else works without it, you can just click OK.
-If Python is installed but the message stays (for example you only have Python 3.14), create a file called `python.cfg` next to the app containing the full path to the Python library, for example:
+If Python is installed but the message stays (for example you only have Python 3.14), create a text file called `python.cfg` that contains only the full path to the Python library, and put it here:
+- Windows: in the folder next to `LogicAnalyzer.exe`
+- Mac: right-click LogicAnalyzer.app → *Show Package Contents* → `Contents` → `MacOS`
+
+Example paths for the file content:
 - Windows: `C:\Users\you\AppData\Local\Programs\Python\Python313\python313.dll`
 - Mac: `/opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/lib/libpython3.13.dylib`
 - Linux: `/usr/lib/x86_64-linux-gnu/libpython3.13.so`
